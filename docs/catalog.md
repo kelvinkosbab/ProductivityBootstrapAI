@@ -29,6 +29,11 @@ Every skill in the bundle. Each works on pasted text or uploaded files; connecto
 | [`spreadsheet-analyst`](../plugins/sheets-pro/skills/spreadsheet-analyst/SKILL.md) | Answers questions, pivots, charts, outliers | code execution |
 | [`formula-helper`](../plugins/sheets-pro/skills/formula-helper/SKILL.md) | Writes, explains, and debugs formulas for Sheets and Excel | any |
 | [`data-cleanup`](../plugins/sheets-pro/skills/data-cleanup/SKILL.md) | Dedupe, standardize, fix types, with a change log, on a copy | code execution |
+| [`sheet-builder`](../plugins/sheets-pro/skills/sheet-builder/SKILL.md) | Builds a tracker, budget, log, or pipeline from a description: tabs, dropdowns, formatting, formulas | Sheets or Excel connector, or an xlsx tool |
+| [`pivot-and-dashboard`](../plugins/sheets-pro/skills/pivot-and-dashboard/SKILL.md) | Pivot tables, charts, slicers, and one-page dashboards inside the workbook | Sheets or Excel connector |
+| [`report-from-sheet`](../plugins/sheets-pro/skills/report-from-sheet/SKILL.md) | Weekly or monthly report from sheet data: headline, drivers, charts, caveats | code execution + docs or email connector |
+| [`spreadsheet-automation`](../plugins/sheets-pro/skills/spreadsheet-automation/SKILL.md) | Apps Script, Office Scripts + Power Automate, or VBA for scheduled emails, refreshes, archiving, timestamps | any |
+| [`sheet-data-connector`](../plugins/sheets-pro/skills/sheet-data-connector/SKILL.md) | Import and sync data from other sheets, files, web, forms, Jira, CRMs, databases (IMPORTRANGE, Power Query, add-ons) | any |
 
 ## meetings-pro
 | Skill | What it does | Best with |

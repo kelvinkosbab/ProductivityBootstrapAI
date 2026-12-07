@@ -23,7 +23,7 @@
     {
       "name": "sheets-pro",
       "source": "./plugins/sheets-pro",
-      "description": "Analyze spreadsheets, write and explain formulas that work in both Google Sheets and Excel, and clean messy data safely."
+      "description": "Analyze spreadsheets, build trackers and dashboards, write reports from sheets, write and explain formulas, clean data, automate with Apps Script, Office Scripts, or Power Automate, and connect sheets to other tools, in Google Sheets and Excel."
     },
     {
       "name": "meetings-pro",

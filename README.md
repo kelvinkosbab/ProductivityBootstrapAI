@@ -37,7 +37,7 @@ See [docs/catalog.md](docs/catalog.md) for every skill and [docs/roadmap.md](doc
 | `getting-started` | `productivity-onboarding` |
 | `email-pro` | `inbox-triage`, `email-reply-drafter`, `email-thread-summarizer`, `follow-up-tracker` |
 | `docs-pro` | `doc-drafter`, `doc-editor`, `doc-summarizer`, `deck-builder` |
-| `sheets-pro` | `spreadsheet-analyst`, `formula-helper`, `data-cleanup` |
+| `sheets-pro` | `spreadsheet-analyst`, `formula-helper`, `data-cleanup`, `sheet-builder`, `pivot-and-dashboard`, `report-from-sheet`, `spreadsheet-automation`, `sheet-data-connector` |
 | `meetings-pro` | `meeting-prep`, `meeting-notes-to-actions`, `weekly-status-report` |
 | `work-tracking-pro` | `ticket-writer`, `backlog-groomer`, `sprint-planner`, `standup-summarizer`, `sprint-review-and-retro`, `tracker-query-helper` |
 | `chat-pro` | `channel-catchup` |

@@ -1,9 +1,22 @@
 {
   "name": "sheets-pro",
   "version": "0.1.0",
-  "description": "Analyze spreadsheets, write and explain formulas that work in both Google Sheets and Excel, and clean messy data safely.",
-  "author": { "name": "ProductivityBootstrapAI contributors" },
+  "description": "Analyze spreadsheets, build trackers and dashboards, write reports from sheets, write and explain formulas, clean data, automate with Apps Script, Office Scripts, or Power Automate, and connect sheets to other tools, in Google Sheets and Excel.",
+  "author": {
+    "name": "ProductivityBootstrapAI contributors"
+  },
   "homepage": "https://github.com/kelvinkosbab/ProductivityBootstrapAI",
   "license": "MIT",
-  "keywords": ["spreadsheets", "google-sheets", "excel", "formulas"]
+  "keywords": [
+    "spreadsheets",
+    "google-sheets",
+    "excel",
+    "formulas",
+    "apps-script",
+    "office-scripts",
+    "power-automate",
+    "power-query",
+    "pivot-tables",
+    "dashboards"
+  ]
 }

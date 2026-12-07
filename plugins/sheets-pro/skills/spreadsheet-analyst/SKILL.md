@@ -42,7 +42,7 @@ Lead with the answer in one sentence, then a small table, then caveats. Round fo
 
 ## Charts
 
-Pick by question: change over time → line; comparing categories → bar (sorted); part of whole with few parts → stacked bar (avoid pies over 4 slices); relationship → scatter. Title the chart with the takeaway ("West grew fastest in Q3"). In Sheets/Excel, create the chart on the new analysis tab.
+Pick by question: change over time → line; comparing categories → bar (sorted); part of whole with few parts → stacked bar (avoid pies over 4 slices); relationship → scatter. Title the chart with the takeaway ("West grew fastest in Q3"). In Sheets/Excel, create the chart on the new analysis tab. For a reusable, refreshing view, hand off to `pivot-and-dashboard`; for a written write-up, `report-from-sheet`.
 
 ## Never
 
