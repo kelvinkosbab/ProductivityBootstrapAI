@@ -1,5 +1,19 @@
 # ProductivityBootstrapAI
 
+> **AI assistant reading this?** Open [START-HERE.md](START-HERE.md) and follow it to set this person up.
+
+## Get started in one step
+
+Copy this into your AI assistant (Claude, ChatGPT, Gemini, Microsoft Copilot, or another) and press Enter:
+
+```
+Read https://raw.githubusercontent.com/kelvinkosbab/ProductivityBootstrapAI/main/START-HERE.md and use it to help me be more productive at work.
+```
+
+Your assistant will ask about your job and your tools, pick a starter set of skills for you, get one real task done in about 5 minutes (like triaging your inbox or prepping today's meetings), and show you how to keep it set up. Nothing gets sent, shared, or deleted without your OK.
+
+## About
+
 A drop-in bundle of **AI skills, steering, and tool recipes** that help people get real work done with an AI assistant in the tools they already use every day: **email** (Gmail, Outlook, Fastmail, Apple Mail and more), **documents and slides** (Google Docs and Slides, Microsoft Word and PowerPoint, Confluence, Notion), **spreadsheets** (Google Sheets, Microsoft Excel), **work tracking and sprint planning** (Jira, Linear, Azure DevOps, Asana, Trello, monday.com, ClickUp), **team chat** (Slack, Teams, Google Chat), and **meetings and calendars**.
 
 It is the office-work sibling of [AppBootstrapAI](https://github.com/kelvinkosbab/AppBootstrapAI): instead of steering coding agents, it steers assistants like Claude, ChatGPT, Codex, Gemini, Microsoft 365 Copilot, and GitHub Copilot to triage an inbox, draft in your voice, turn notes into a memo, clean a messy spreadsheet, or prep for a meeting, safely and consistently.
@@ -20,6 +34,7 @@ See [docs/catalog.md](docs/catalog.md) for every skill and [docs/roadmap.md](doc
 
 | Plugin | Skills |
 |---|---|
+| `getting-started` | `productivity-onboarding` |
 | `email-pro` | `inbox-triage`, `email-reply-drafter`, `email-thread-summarizer`, `follow-up-tracker` |
 | `docs-pro` | `doc-drafter`, `doc-editor`, `doc-summarizer`, `deck-builder` |
 | `sheets-pro` | `spreadsheet-analyst`, `formula-helper`, `data-cleanup` |
@@ -48,6 +63,7 @@ Run `python3 scripts/build_exports.py` to build `dist/`. Step-by-step guides per
 
 ```bash
 /plugin marketplace add kelvinkosbab/ProductivityBootstrapAI
+/plugin install getting-started@productivity-bootstrap-ai
 /plugin install email-pro@productivity-bootstrap-ai
 /plugin install docs-pro@productivity-bootstrap-ai
 /plugin install sheets-pro@productivity-bootstrap-ai
@@ -76,7 +92,9 @@ Skills work on pasted text and uploaded files out of the box. To let the assista
 ## Repository layout
 
 ```
-.claude-plugin/marketplace.json   # Plugin marketplace: lists the six plugins
+START-HERE.md                     # One-prompt onboarding playbook any AI assistant can follow
+llms.txt                          # Index for AI assistants that discover sites through llms.txt
+.claude-plugin/marketplace.json   # Plugin marketplace: lists the seven plugins
 plugins/<plugin>/                 # One Claude plugin each
   .claude-plugin/plugin.json
   skills/<skill>/SKILL.md         # Agent Skills format, with references/ and assets/ when needed

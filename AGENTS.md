@@ -2,6 +2,10 @@
 
 > **For AI agents.** How to use this package to help a person with email, documents, spreadsheets, and meetings. Humans: see [README.md](README.md). Contributors: see [CLAUDE.md](CLAUDE.md).
 
+## A person asked you to help them with this project?
+
+Follow [START-HERE.md](START-HERE.md). It walks them through a short interview, a starter pack of skills, connecting their tools, a first task done in about 5 minutes, and keeping it set up in your app. Use the rest of this file for later tasks.
+
 ## If you load skills natively
 
 Claude, ChatGPT, Codex, Gemini, Microsoft 365 Copilot, and GitHub Copilot all read Agent Skills. Install with the plugin marketplace (Claude) or `scripts/install_skills.sh --agent <claude|codex|gemini|copilot>`, or follow [docs/agents/](docs/agents/README.md) for your agent. Pick skills by their `description`.

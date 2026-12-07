@@ -8,7 +8,7 @@ Build the upload files once:
 python3 scripts/build_exports.py     # writes dist/
 ```
 
-Or download them: every PR's CI run has a **skill-exports** artifact, and each tagged release attaches the zips.
+Or download them from the latest release: `https://github.com/kelvinkosbab/ProductivityBootstrapAI/releases/latest/download/<skill>.zip` (and `<skill>-m365.zip` for Microsoft 365 Copilot). Every PR's CI run also has a **skill-exports** artifact.
 
 | Agent | How to install | Guide |
 |---|---|---|

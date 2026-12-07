@@ -2,6 +2,11 @@
 
 Every skill in the bundle. Each works on pasted text or uploaded files; connectors add live access.
 
+## getting-started
+| Skill | What it does | Best with |
+|---|---|---|
+| [`productivity-onboarding`](../plugins/getting-started/skills/productivity-onboarding/SKILL.md) | Guided setup: role and tools interview, starter pack, first win, what to try next | any |
+
 ## email-pro
 | Skill | What it does | Best with |
 |---|---|---|

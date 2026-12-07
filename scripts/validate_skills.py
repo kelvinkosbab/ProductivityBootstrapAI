@@ -101,6 +101,14 @@ def main() -> int:
     for s in skills:
         if f"`{s}`" not in catalog:
             err(ROOT / "docs" / "catalog.md", f"skill '{s}' is not listed")
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from update_skill_index import INDEX, render
+
+    if not INDEX.exists() or INDEX.read_text(encoding="utf-8") != render():
+        err(INDEX, "out of date; run python3 scripts/update_skill_index.py")
+    for page in ("START-HERE.md", "llms.txt"):
+        if not (ROOT / page).exists():
+            errors.append(f"{page} is missing (onboarding entry point)")
     if len(set(skills)) != len(skills):
         errors.append("duplicate skill names across plugins")
     for e in errors:

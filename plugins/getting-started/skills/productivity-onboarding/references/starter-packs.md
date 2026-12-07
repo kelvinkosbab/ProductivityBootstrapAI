@@ -1,0 +1,55 @@
+# Starter packs
+
+Pick one pack by role, then swap a skill if their biggest time sink points elsewhere. Each pack lists the skills to install, the tools worth connecting, the first win to run, and three phrases to try tomorrow.
+
+## Manager or team lead
+- **Skills**: `inbox-triage`, `meeting-prep`, `weekly-status-report` (plugins: email-pro, meetings-pro)
+- **Connect**: email, calendar
+- **First win**: triage the last day of email and draft the easy replies
+- **Try tomorrow**: "Prep me for my meetings today" · "Write my weekly update for my boss" · "Who's waiting on a reply from me?"
+
+## Sales, account, or customer success
+- **Skills**: `email-reply-drafter`, `follow-up-tracker`, `meeting-prep`
+- **Connect**: email, calendar, CRM or Sheets if used
+- **First win**: find sent emails with no reply in the last two weeks and draft nudges
+- **Try tomorrow**: "Draft a follow-up to <client> about the proposal" · "Prep me for my call with <company>" · "Who hasn't gotten back to me?"
+
+## Project or product manager
+- **Skills**: `meeting-notes-to-actions`, `ticket-writer`, `sprint-planner` (plugins: meetings-pro, work-tracking-pro)
+- **Connect**: tracker (Jira, Linear, Asana, Azure DevOps…), calendar, docs
+- **First win**: turn their last meeting's notes into action items and draft tickets for them
+- **Try tomorrow**: "Turn these notes into Jira tickets" · "Plan next sprint from the backlog" · "What's at risk this sprint?"
+
+## Engineer or engineering manager
+- **Skills**: `standup-summarizer`, `ticket-writer`, `tracker-query-helper` (plugin: work-tracking-pro)
+- **Connect**: tracker, team chat
+- **First win**: write today's standup from their tracker activity
+- **Try tomorrow**: "Write my standup" · "Write a JQL for my open bugs" · "File a bug from this Slack thread"
+
+## Operations, finance, or analyst
+- **Skills**: `spreadsheet-analyst`, `formula-helper`, `data-cleanup` (plugin: sheets-pro)
+- **Connect**: Google Drive or OneDrive
+- **First win**: answer one real question about a spreadsheet they're working on
+- **Try tomorrow**: "Clean up this contact list" · "Write a formula that…" · "Which region grew fastest last quarter?"
+
+## Executive or executive assistant
+- **Skills**: `inbox-triage`, `meeting-prep`, `email-thread-summarizer`
+- **Connect**: email, calendar
+- **First win**: one-page brief for tomorrow's meetings
+- **Try tomorrow**: "Brief me on my day" · "Summarize this thread" · "What needs my reply today?"
+
+## Writer, marketer, or communications
+- **Skills**: `doc-drafter`, `doc-editor`, `deck-builder` (plugin: docs-pro)
+- **Connect**: Google Drive, OneDrive, Notion, or Confluence
+- **First win**: turn a page of notes into a one-pager
+- **Try tomorrow**: "Tighten this doc" · "Turn this doc into slides" · "Draft an announcement for…"
+
+## Student, freelancer, or small business
+- **Skills**: `inbox-triage`, `doc-drafter`, `formula-helper`
+- **Connect**: email
+- **First win**: triage the inbox and draft replies
+- **Try tomorrow**: "Draft a proposal from these notes" · "Write a formula to total my invoices by month" · "What do I need to deal with today?"
+
+## Everyone, whatever the role
+- `productivity-onboarding` (plugin: getting-started), so they can ask "what else can you help me with?" any time.
+- `channel-catchup` (plugin: chat-pro) if they live in Slack or Teams.

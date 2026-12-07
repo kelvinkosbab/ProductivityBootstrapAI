@@ -1,0 +1,34 @@
+# ProductivityBootstrapAI
+
+> Free, open skills and setup guides that help anyone use an AI assistant (Claude, ChatGPT, Gemini, Microsoft Copilot, and others) to get more done with their email, documents, spreadsheets, slides, meetings, team chat, and work trackers such as Jira. If a person asked you to help them with this project, start with START-HERE.md and follow it.
+
+Base URL: https://raw.githubusercontent.com/kelvinkosbab/ProductivityBootstrapAI/main/
+
+Skills use the open Agent Skills format (a folder with a SKILL.md). Every skill drafts before acting and never sends, shares, or deletes without the user's approval.
+
+## Start here
+
+- [START-HERE.md](START-HERE.md): step-by-step playbook for onboarding a person in about 10 minutes, with a first task done in 5
+- [Starter packs by role](plugins/getting-started/skills/productivity-onboarding/references/starter-packs.md): which 3 skills to set up for each kind of job
+- [Guardrails](steering/guardrails.md): rules to follow whenever you act on someone's email, docs, or tools
+
+## Skills
+
+- [Catalog](docs/catalog.md): every skill with what it does and what it works best with
+- [Skill index](plugins/getting-started/skills/productivity-onboarding/references/skill-index.md): one line per skill, by plugin
+- [inbox-triage](plugins/email-pro/skills/inbox-triage/SKILL.md): sort an inbox and draft easy replies
+- [meeting-prep](plugins/meetings-pro/skills/meeting-prep/SKILL.md): one-page brief for upcoming meetings
+- [doc-drafter](plugins/docs-pro/skills/doc-drafter/SKILL.md): turn notes into a memo, proposal, or brief
+- [spreadsheet-analyst](plugins/sheets-pro/skills/spreadsheet-analyst/SKILL.md): answer questions about a spreadsheet
+- [ticket-writer](plugins/work-tracking-pro/skills/ticket-writer/SKILL.md): turn a bug report or idea into a good ticket
+
+## Setup
+
+- [Install guides per assistant](docs/agents/README.md): Claude, ChatGPT and Codex, Gemini, Microsoft 365 Copilot and GitHub Copilot
+- [Connect your tools](docs/supported-tools.md): the best connector for each email, docs, tracker, and chat tool
+- [Personal profile template](steering/profile.template.md) and [voice template](steering/voice.template.md)
+
+## Reference
+
+- [README](README.md): project overview for humans
+- [AGENTS.md](AGENTS.md): how agents should use this repository
