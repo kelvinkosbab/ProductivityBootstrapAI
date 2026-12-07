@@ -11,6 +11,8 @@ dist/
   zip-root/<name>.zip       Zip with SKILL.md at the archive root. Required by Microsoft 365
                             Copilot (Agent Builder and Copilot Chat skills).
   bundles/<plugin>.zip      All skills of one plugin, each in its own folder.
+  release/                  Flat, uniquely named copies for GitHub release assets:
+                            <skill>.zip (folder layout) and <skill>-m365.zip (root layout).
   manifest.json             Index of every skill with its plugin and description.
 
 Standard library only; runs on Python 3.9+.
@@ -86,6 +88,10 @@ def main() -> int:
                 (out / "agents" / "openai.yaml").write_text(openai_yaml(name, fm["description"]))
                 zip_dir(out, DIST / "zip" / f"{name}.zip", f"{name}/")
                 zip_dir(out, DIST / "zip-root" / f"{name}.zip", "")
+                release = DIST / "release"
+                release.mkdir(exist_ok=True)
+                shutil.copy(DIST / "zip" / f"{name}.zip", release / f"{name}.zip")
+                shutil.copy(DIST / "zip-root" / f"{name}.zip", release / f"{name}-m365.zip")
                 for f in sorted(out.rglob("*")):
                     if f.is_file():
                         bz.write(f, f"{name}/{f.relative_to(out).as_posix()}")

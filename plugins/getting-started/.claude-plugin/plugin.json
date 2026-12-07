@@ -1,0 +1,9 @@
+{
+  "name": "getting-started",
+  "version": "0.1.0",
+  "description": "Guided setup: learns your role and tools, picks a starter pack of skills, gets you a quick first win, and suggests what to try next.",
+  "author": { "name": "ProductivityBootstrapAI contributors" },
+  "homepage": "https://github.com/kelvinkosbab/ProductivityBootstrapAI",
+  "license": "MIT",
+  "keywords": ["onboarding", "getting-started", "productivity"]
+}
