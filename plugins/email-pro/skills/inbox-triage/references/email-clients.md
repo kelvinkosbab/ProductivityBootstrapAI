@@ -4,8 +4,8 @@ Use the right search syntax for the user's client when proposing searches, filte
 
 | Client | Connect an assistant | Search examples |
 |---|---|---|
-| **Gmail** | Claude/ChatGPT Gmail connector; Google's Gmail MCP; community Workspace MCP | `is:unread in:inbox newer_than:1d` · `from:dana has:attachment` · `older_than:3d in:sent -in:chats` · `category:promotions` |
-| **Outlook (new, classic, web)** | Claude Microsoft 365 connector; Microsoft Work IQ MCP; community Graph MCP | `isread:no received:yesterday` · `from:dana hasattachments:yes` · `subject:"Q3 budget"` · `received>=2026-12-01` |
+| **Gmail** | Built-in Gmail connectors (Claude, ChatGPT, Gemini); Google's Gmail MCP; community Workspace MCP | `is:unread in:inbox newer_than:1d` · `from:dana has:attachment` · `older_than:3d in:sent -in:chats` · `category:promotions` |
+| **Outlook (new, classic, web)** | Built-in Microsoft 365 connectors (Claude, ChatGPT, Copilot); Microsoft Work IQ MCP; community Graph MCP | `isread:no received:yesterday` · `from:dana hasattachments:yes` · `subject:"Q3 budget"` · `received>=2026-12-01` |
 | **Apple Mail** | No official MCP; use pasted text, exported `.eml`/`.mbox`, or the account's own provider (iCloud via IMAP, Gmail, Exchange) | Smart Mailboxes: "Message is unread" + "Date received is today" |
 | **Fastmail** | Official Fastmail MCP (`api.fastmail.com/mcp`) | `is:unread in:inbox after:yesterday` · `from:dana has:attachment` |
 | **Proton Mail** | No hosted MCP; Proton Mail Bridge exposes IMAP locally for desktop tools | `is:unread`, sender/subject filters in the search bar |

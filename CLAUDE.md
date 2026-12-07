@@ -10,6 +10,8 @@
 - `plugins/<plugin>/skills/<skill>/SKILL.md` holds one skill. The folder name must equal the skill's `name`.
 - `steering/` holds templates people fill in once (profile, voice) and exports for other assistants.
 - `mcp-recipes/*.json` holds one MCP server recipe each, with the same fields as AppBootstrapAI's recipes: `name`, `display_name`, `provider`, `description`, `config`, `setup`, `homepage`, plus `scopes_note` and `status`.
+- `docs/agents/` holds install guides per AI vendor. Skills must stay vendor-neutral: no Claude-only tool names or features in a `SKILL.md`; describe capabilities ("if a Gmail tool is available") instead.
+- `scripts/build_exports.py` builds `dist/` (zips for each upload flavor, plus `agents/openai.yaml`); `scripts/install_skills.sh` installs into each agent's skills folder. Never commit `dist/`.
 - `docs/supported-tools.md` maps each tool to its connector and recipe; update it with any new recipe.
 - `docs/catalog.md` must list every skill. Update it in the same change that adds or renames one.
 
@@ -31,4 +33,4 @@
 
 ## Checks
 
-Run `python3 scripts/validate_skills.py` before committing. CI runs the same check.
+Run `python3 scripts/validate_skills.py` before committing. It enforces the strictest limits across agents (Microsoft 365 Copilot's 20,000-character instructions). CI runs it and `python3 scripts/build_exports.py`.
