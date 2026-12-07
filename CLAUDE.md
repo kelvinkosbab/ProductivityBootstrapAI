@@ -33,4 +33,24 @@
 
 ## Checks
 
-Run `python3 scripts/validate_skills.py` before committing. It enforces the strictest limits across agents (Microsoft 365 Copilot's 20,000-character instructions). CI runs it and `python3 scripts/build_exports.py`.
+Run `python3 scripts/validate_skills.py` before committing. It enforces the strictest limits across agents (Microsoft 365 Copilot's 20,000-character instructions).
+
+Every PR runs (`.github/workflows/`):
+
+- **CI / validate** (required on main): repo rules, `agentskills validate` on each skill, `claude plugin validate` on the marketplace and each plugin, export build (uploaded as the `skill-exports` artifact).
+- **CI / lint**: `ruff check` and `ruff format --check` on `scripts/`, `shellcheck` on `scripts/*.sh` and `tests/*.sh`.
+- **CI / python 3.9 and 3.13**: scripts must run on macOS's Python 3.9, so use `from __future__ import annotations` and no 3.10+ syntax at runtime.
+- **CI / install**: `tests/test_install.sh` on Ubuntu and on macOS's system bash 3.2. Avoid bash 4+ features (associative arrays, `${var,,}`, `mapfile`) and expanding empty arrays under `set -u`.
+- **CI / links**: repo-relative links (lychee, offline). External links run weekly in `links-weekly.yml`.
+- **Secrets / gitleaks**: never commit OAuth client secrets or tokens; use placeholders like `<your-client-secret>`.
+
+Tool versions are pinned in `requirements-ci.txt`, the `claude-code` version in `ci.yml`, and actions by commit SHA; Dependabot updates them. Tag `vX.Y.Z` to publish a release with the export zips.
+
+Run the same checks locally:
+
+```bash
+python3 -m pip install -r requirements-ci.txt
+python3 scripts/validate_skills.py && for s in plugins/*/skills/*/; do agentskills validate "$s"; done
+ruff check scripts/ && ruff format --check scripts/ && shellcheck scripts/*.sh tests/*.sh
+bash tests/test_install.sh
+```

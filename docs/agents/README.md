@@ -8,6 +8,8 @@ Build the upload files once:
 python3 scripts/build_exports.py     # writes dist/
 ```
 
+Or download them: every PR's CI run has a **skill-exports** artifact, and each tagged release attaches the zips.
+
 | Agent | How to install | Guide |
 |---|---|---|
 | **Claude** (claude.ai, desktop, Cowork, Claude Code) | Plugin marketplace, or upload `dist/zip/<skill>.zip` | [claude.md](claude.md) |

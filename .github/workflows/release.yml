@@ -1,0 +1,41 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # create the GitHub release
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Validate and build
+        run: |
+          python scripts/validate_skills.py
+          python scripts/build_exports.py
+      - name: Package release assets
+        run: |
+          cd dist
+          zip -qr ../skills-folder-layout.zip zip
+          zip -qr ../skills-m365-root-layout.zip zip-root
+          zip -qr ../skills-unpacked.zip skills manifest.json
+          cp bundles/*.zip ..
+      - uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        with:
+          generate_release_notes: true
+          files: |
+            skills-folder-layout.zip
+            skills-m365-root-layout.zip
+            skills-unpacked.zip
+            *-pro.zip

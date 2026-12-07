@@ -6,6 +6,7 @@ Checks each plugins/*/skills/*/SKILL.md against the Agent Skills spec
 manifests, that MCP recipes parse, and that docs/catalog.md lists every skill.
 Standard library only. Exit code 1 on any error.
 """
+
 from __future__ import annotations
 
 import json
@@ -37,7 +38,10 @@ def frontmatter(path: Path) -> dict[str, str]:
         if m:
             fields[m.group(1)] = m.group(2).strip().strip('"')
     if len(text) > 20000:
-        err(path, f"SKILL.md is {len(text)} chars; Microsoft 365 Copilot caps skill instructions at 20,000")
+        err(
+            path,
+            f"SKILL.md is {len(text)} chars; Microsoft 365 Copilot caps it at 20,000",
+        )
     body_lines = text[end + 4 :].count("\n")
     if body_lines > 500:
         err(path, f"body is {body_lines} lines; keep SKILL.md under 500")
@@ -82,7 +86,7 @@ def main() -> int:
         if json.loads(manifest.read_text()).get("name") != entry["name"]:
             err(manifest, f"name must equal marketplace entry '{entry['name']}'")
         for skill_md in sorted(pdir.glob("skills/*/SKILL.md")):
-            if (n := check_skill(skill_md)):
+            if n := check_skill(skill_md):
                 skills.append(n)
     listed = {p.name for p in (ROOT / "plugins").iterdir() if p.is_dir()}
     declared = {e["name"] for e in data.get("plugins", [])}
