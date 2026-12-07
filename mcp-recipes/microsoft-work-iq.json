@@ -1,0 +1,17 @@
+{
+  "name": "microsoft-work-iq",
+  "display_name": "Microsoft Work IQ MCP (official, hosted)",
+  "provider": "microsoft",
+  "status": "rolling-out",
+  "description": "Microsoft's single MCP endpoint for Microsoft 365 data (mail, calendar, Teams, Word, SharePoint, OneDrive, people), with tools that discover resources at runtime. Replaces the earlier per-workload Agent 365 servers, which Microsoft now keeps only for testing.",
+  "config": {
+    "note": "Endpoint and onboarding depend on your tenant; follow the Work IQ MCP overview and quickstarts with your Microsoft 365 admin."
+  },
+  "setup": [
+    "Requires a Microsoft 365 tenant where an admin has enabled Work IQ MCP; the Tools registry in the Microsoft 365 admin center is the source of truth.",
+    "Microsoft publishes quickstarts for Foundry and GitHub Copilot CLI; other MCP clients connect to the same endpoint with Entra ID sign-in.",
+    "Prefer this over community servers for work accounts when your tenant offers it."
+  ],
+  "scopes_note": "Permissions are granted and audited centrally by your tenant admin.",
+  "homepage": "https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/mcp/overview"
+}

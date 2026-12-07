@@ -1,6 +1,6 @@
 ---
 name: inbox-triage
-description: Sorts an inbox into what needs a reply, what needs action, what to read later, and what to archive, then drafts quick replies for the easy ones. Works with Gmail or Outlook through a connector, or on pasted or exported emails. Use when the user asks to triage, clean up, catch up on, or get through their inbox or email, asks "what do I need to deal with today", or returns from time off.
+description: Sorts an inbox into what needs a reply, what needs action, what to read later, and what to archive, then drafts quick replies for the easy ones. Works with Gmail, Outlook, Fastmail, and other mail apps through a connector, or on pasted or exported emails. Use when the user asks to triage, clean up, catch up on, or get through their inbox or email, asks "what do I need to deal with today", or returns from time off.
 license: MIT
 metadata:
   author: ProductivityBootstrapAI contributors
@@ -14,6 +14,7 @@ Turn a pile of unread mail into a short, ranked list the user can act on in minu
 ## Inputs
 
 - **With a mail connector** (Gmail or Outlook MCP, see `mcp-recipes/`): search for the window the user named. Default to unread mail in the inbox from the last 24 hours, or since their last working day on a Monday. Fetch headers and snippets first and open full bodies only for messages that need it.
+- **Other mail apps** (Apple Mail, Fastmail, Proton Mail, Yahoo, Superhuman, Spark, Thunderbird): see `references/email-clients.md` for how each connects and its search syntax.
 - **Without one**: work on pasted emails, an exported `.eml`/`.mbox`, or a screenshot. Say which messages you could see.
 
 If the user has a `steering/profile.md`, read it for their VIPs, projects, and working hours.

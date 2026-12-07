@@ -1,0 +1,18 @@
+{
+  "name": "notion",
+  "display_name": "Notion MCP (official, hosted)",
+  "provider": "notion",
+  "status": "stable",
+  "description": "Official Notion server for pages, databases, and search, often used for wikis, meeting notes, and lightweight sprint boards.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.notion.com/mcp"
+  },
+  "setup": [
+    "Claude apps: Settings → Connectors → Notion.",
+    "Claude Code: claude mcp add --transport http notion https://mcp.notion.com/mcp, then /mcp to sign in.",
+    "Business and Enterprise workspaces can issue an MCP token from the Developer portal instead of browser sign-in."
+  ],
+  "scopes_note": "Access is limited to what the signed-in user can see in the chosen workspace.",
+  "homepage": "https://developers.notion.com/docs/get-started-with-mcp"
+}

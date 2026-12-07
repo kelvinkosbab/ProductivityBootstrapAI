@@ -1,0 +1,18 @@
+{
+  "name": "asana",
+  "display_name": "Asana MCP server V2 (official, hosted)",
+  "provider": "asana",
+  "status": "stable",
+  "description": "Official Asana server for tasks, projects, portfolios, goals, and the work graph.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.asana.com/v2/mcp"
+  },
+  "setup": [
+    "Claude apps: install the Asana app from Connectors.",
+    "Other clients: add the URL and sign in with OAuth. Some clients need a client ID and secret from Asana's integration guide.",
+    "The old beta endpoint (https://mcp.asana.com/sse) is deprecated; move to v2."
+  ],
+  "scopes_note": "Asana admins can allow or block individual MCP clients under app management.",
+  "homepage": "https://developers.asana.com/docs/using-asanas-mcp-server"
+}

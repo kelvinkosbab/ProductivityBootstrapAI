@@ -1,0 +1,18 @@
+{
+  "name": "azure-devops",
+  "display_name": "Azure DevOps remote MCP server (official, hosted)",
+  "provider": "microsoft",
+  "status": "public-preview",
+  "description": "Microsoft's hosted server for Azure Boards work items, sprints/iterations, repos, pipelines, and wikis.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.dev.azure.com/<your-organization>"
+  },
+  "setup": [
+    "Replace <your-organization> with your Azure DevOps organization name.",
+    "Sign in with Microsoft Entra ID; you need project membership for what you query.",
+    "A local server (Node.js 20+, PAT or Entra auth) is also available from Microsoft; see the homepage."
+  ],
+  "scopes_note": "Follows your Azure DevOps project permissions.",
+  "homepage": "https://learn.microsoft.com/azure/devops/mcp-server/remote-mcp-server"
+}

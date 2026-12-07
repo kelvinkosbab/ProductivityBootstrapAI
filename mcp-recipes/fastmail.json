@@ -1,0 +1,17 @@
+{
+  "name": "fastmail",
+  "display_name": "Fastmail MCP server (official, hosted)",
+  "provider": "fastmail",
+  "status": "stable",
+  "description": "Official Fastmail server for mail, calendar, and contacts.",
+  "config": {
+    "type": "http",
+    "url": "https://api.fastmail.com/mcp"
+  },
+  "setup": [
+    "Add the URL as a connector in Claude or ChatGPT and complete Fastmail's OAuth consent.",
+    "Pick an access level at consent: Read-only, Write (drafts, contacts, events), or Send."
+  ],
+  "scopes_note": "Choose Write, not Send: the email skills save drafts and leave sending to you.",
+  "homepage": "https://fastmail.com/blog/an-mcp-server-for-fastmail"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "trello",
+  "display_name": "Trello MCP server (official, hosted)",
+  "provider": "atlassian",
+  "status": "stable",
+  "description": "Official Trello server: boards, lists, cards, checklists, and comments in the workspaces you authorize.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.trello.com/v1"
+  },
+  "setup": [
+    "Add Trello from Claude's connectors directory, or add the URL as a custom connector.",
+    "On the OAuth consent screen choose only the workspaces the assistant needs.",
+    "To widen access later, disconnect and reconnect."
+  ],
+  "scopes_note": "Limited to the workspaces selected at consent.",
+  "homepage": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/"
+}

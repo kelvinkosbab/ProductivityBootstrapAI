@@ -1,6 +1,6 @@
 {
   "name": "productivity-bootstrap-ai",
-  "description": "Skills for everyday office work with AI: email, documents, spreadsheets, and meetings across Google Workspace and Microsoft 365.",
+  "description": "Skills for everyday work with AI: email, documents, spreadsheets, slides, meetings, chat, and sprint planning across Google Workspace, Microsoft 365, Atlassian, and popular work trackers.",
   "owner": {
     "name": "Kelvin Kosbab"
   },
@@ -13,7 +13,7 @@
     {
       "name": "docs-pro",
       "source": "./plugins/docs-pro",
-      "description": "Draft memos, briefs, and proposals from notes, edit and tighten documents as suggestions, and summarize long docs in Google Docs or Word."
+      "description": "Draft memos, briefs, and proposals from notes, build slide decks, edit documents as suggestions, and summarize long docs in Google Docs, Word, Confluence, Notion, PowerPoint, or Slides."
     },
     {
       "name": "sheets-pro",
@@ -24,6 +24,16 @@
       "name": "meetings-pro",
       "source": "./plugins/meetings-pro",
       "description": "Prep for meetings from your calendar, email, and docs, turn notes into action items, and write weekly status reports."
+    },
+    {
+      "name": "work-tracking-pro",
+      "source": "./plugins/work-tracking-pro",
+      "description": "Write tickets, groom backlogs, plan sprints, summarize standups, and run sprint reviews and retros in Jira, Linear, Azure DevOps, Asana, Trello, monday.com, ClickUp, or Notion."
+    },
+    {
+      "name": "chat-pro",
+      "source": "./plugins/chat-pro",
+      "description": "Catch up on Slack, Microsoft Teams, and Google Chat: what was decided, what needs you, and drafts for your replies."
     }
   ]
 }

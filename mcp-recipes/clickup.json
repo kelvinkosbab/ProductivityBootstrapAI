@@ -1,0 +1,17 @@
+{
+  "name": "clickup",
+  "display_name": "ClickUp MCP server (official, hosted)",
+  "provider": "clickup",
+  "status": "stable",
+  "description": "Official ClickUp server for tasks, lists, docs, and comments. Available on all plans with daily call limits by plan.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.clickup.com/mcp"
+  },
+  "setup": [
+    "Add the URL as a connector; sign in with OAuth 2.1 (PKCE). Personal API keys are not supported.",
+    "Without the Everything AI add-on, calls are capped per 24 hours (Free 100 up to Enterprise Plus 25,000)."
+  ],
+  "scopes_note": "Access follows the signed-in user's ClickUp permissions.",
+  "homepage": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+}
