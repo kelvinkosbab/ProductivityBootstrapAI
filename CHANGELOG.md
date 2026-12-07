@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Support OpenAI (ChatGPT, Codex), Google (Gemini app, Gemini Enterprise, Gemini CLI), and Microsoft (Microsoft 365 Copilot, Copilot Studio, GitHub Copilot) alongside Claude: `scripts/build_exports.py` builds upload zips in both layouts plus `agents/openai.yaml`, `scripts/install_skills.sh` installs into each agent's skills folder, and `docs/agents/` has a guide per vendor.
+- Replace `package_skills.sh` with `build_exports.py`; the validator now enforces Microsoft's 20,000-character limit.
+- Steering exports updated: Gemini skills replace Gems; Copilot export covers Agent Builder and GitHub Copilot.
+
 - Add `work-tracking-pro` (ticket writer, backlog groomer, sprint planner, standup summarizer, sprint review and retro, tracker query helper) and `chat-pro` (channel catch-up) plugins.
 - Add `deck-builder` to `docs-pro`; `doc-drafter` now targets Confluence and Notion.
 - Add an email-clients reference covering Gmail, Outlook, Apple Mail, Fastmail, Proton Mail, and others.

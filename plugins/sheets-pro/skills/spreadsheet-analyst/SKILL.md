@@ -19,7 +19,7 @@ Answer the business question, show the evidence, and leave the user's data untou
 
 ## 2. Compute
 
-- **With code execution** (Claude analysis tool, Python): load the file and compute. Prefer exact computation over eyeballing.
+- **With code execution** (a code or data-analysis tool in Claude, ChatGPT, Gemini, or Copilot): load the file and compute. Prefer exact computation over eyeballing.
 - **With a Sheets/Excel connector**: read the range, compute, and if the user wants the result in the workbook, write it to a **new tab** named for the analysis, as live formulas where practical (see `formula-helper`) so it updates.
 - **Pasted data only**: compute carefully and show the intermediate table.
 

@@ -2,13 +2,13 @@
 
 A drop-in bundle of **AI skills, steering, and tool recipes** that help people get real work done with an AI assistant in the tools they already use every day: **email** (Gmail, Outlook, Fastmail, Apple Mail and more), **documents and slides** (Google Docs and Slides, Microsoft Word and PowerPoint, Confluence, Notion), **spreadsheets** (Google Sheets, Microsoft Excel), **work tracking and sprint planning** (Jira, Linear, Azure DevOps, Asana, Trello, monday.com, ClickUp), **team chat** (Slack, Teams, Google Chat), and **meetings and calendars**.
 
-It is the office-work sibling of [AppBootstrapAI](https://github.com/kelvinkosbab/AppBootstrapAI): instead of steering coding agents, it steers assistants like Claude, ChatGPT, Gemini, and Copilot to triage an inbox, draft in your voice, turn notes into a memo, clean a messy spreadsheet, or prep for a meeting, safely and consistently.
+It is the office-work sibling of [AppBootstrapAI](https://github.com/kelvinkosbab/AppBootstrapAI): instead of steering coding agents, it steers assistants like Claude, ChatGPT, Codex, Gemini, Microsoft 365 Copilot, and GitHub Copilot to triage an inbox, draft in your voice, turn notes into a memo, clean a messy spreadsheet, or prep for a meeting, safely and consistently.
 
 ## What you get
 
 | Area | What's inside |
 |---|---|
-| **Skills** (Agent Skills format) | On-demand procedures for email, documents, spreadsheets, and meetings. Each is a folder with a `SKILL.md`, following the open [Agent Skills spec](https://agentskills.io/specification), so they work in Claude (apps, Cowork, Claude Code) and any other agent that reads the format. |
+| **Skills** (Agent Skills format) | On-demand procedures for email, documents, spreadsheets, and meetings. Each is a folder with a `SKILL.md`, following the open [Agent Skills spec](https://agentskills.io/specification), which Claude, ChatGPT, Codex, Gemini, Microsoft 365 Copilot, Copilot Studio, and GitHub Copilot all read. One source, every agent. |
 | **Claude plugins** | The skills are grouped into installable plugins through a plugin marketplace (`.claude-plugin/marketplace.json`). |
 | **Steering** | Templates for *who you are and how you work* (role, voice, priorities, guardrails), plus ready-to-paste versions for ChatGPT custom instructions, Gemini Gems, and Microsoft Copilot. |
 | **MCP recipes** | Vetted configs for connecting an assistant through the Model Context Protocol to Google Workspace, Microsoft 365 (Work IQ), Atlassian (Jira, Confluence, Trello), Linear, Asana, monday.com, ClickUp, Notion, Azure DevOps, Slack, and Fastmail. See [docs/supported-tools.md](docs/supported-tools.md). |
@@ -27,6 +27,21 @@ See [docs/catalog.md](docs/catalog.md) for every skill and [docs/roadmap.md](doc
 | `work-tracking-pro` | `ticket-writer`, `backlog-groomer`, `sprint-planner`, `standup-summarizer`, `sprint-review-and-retro`, `tracker-query-helper` |
 | `chat-pro` | `channel-catchup` |
 
+## Works with
+
+| Agent | Install |
+|---|---|
+| Claude (apps, Cowork, Claude Code) | Plugin marketplace (below) or upload `dist/zip/<skill>.zip` |
+| ChatGPT | Upload `dist/zip/<skill>.zip` in Skills |
+| OpenAI Codex | `scripts/install_skills.sh --agent codex` |
+| Gemini app, Gemini Enterprise | Create or upload a skill (`dist/zip/<skill>.zip`) |
+| Gemini CLI | `scripts/install_skills.sh --agent gemini` |
+| Microsoft 365 Copilot (Chat, Agent Builder, Cowork), Copilot Studio | Upload `dist/zip-root/<skill>.zip` |
+| GitHub Copilot | `scripts/install_skills.sh --agent copilot` |
+| Cursor and others | Copy `dist/skills/` or paste a `SKILL.md` |
+
+Run `python3 scripts/build_exports.py` to build `dist/`. Step-by-step guides per vendor are in [docs/agents/](docs/agents/README.md).
+
 ## Getting started
 
 ### Claude Code or Claude desktop (Cowork)
@@ -41,15 +56,18 @@ See [docs/catalog.md](docs/catalog.md) for every skill and [docs/roadmap.md](doc
 /plugin install chat-pro@productivity-bootstrap-ai
 ```
 
-### Claude.ai (web, desktop, mobile)
+### Every agent on your computer at once
 
-Zip any skill folder (for example `plugins/email-pro/skills/inbox-triage/`) and upload it in **Settings → Capabilities → Skills**. `scripts/package_skills.sh` builds one zip per skill into `dist/`.
+```bash
+git clone https://github.com/kelvinkosbab/ProductivityBootstrapAI
+cd ProductivityBootstrapAI
+scripts/install_skills.sh --link     # Claude + ~/.agents/skills (Codex, Gemini CLI, GitHub Copilot)
+```
 
-### Any other assistant
+### Steering for any assistant
 
-1. Fill in [`steering/profile.template.md`](steering/profile.template.md) once.
-2. Paste the matching export from [`steering/exports/`](steering/exports/) into ChatGPT custom instructions, a Gemini Gem, or Copilot.
-3. Skills are plain Markdown: you can paste a `SKILL.md` into a project's instructions when the assistant doesn't load skills natively.
+1. Fill in [`steering/profile.template.md`](steering/profile.template.md) and [`steering/voice.template.md`](steering/voice.template.md) once.
+2. Paste them, with [`steering/guardrails.md`](steering/guardrails.md), where your assistant keeps personal instructions. [`steering/exports/`](steering/exports/) has a version for ChatGPT, Gemini, and Copilot.
 
 ### Connect your tools (optional, but where the magic is)
 
@@ -65,7 +83,8 @@ plugins/<plugin>/                 # One Claude plugin each
 steering/                         # Profile + writing-voice templates and per-assistant exports
 mcp-recipes/                      # MCP server configs, one per tool
 docs/                             # Catalog, roadmap, research notes, connection guide
-scripts/                          # validate_skills.py, package_skills.sh
+docs/agents/                      # Install guides for Claude, OpenAI, Google, Microsoft, and others
+scripts/                          # validate_skills.py, build_exports.py, install_skills.sh
 ```
 
 ## Contributing

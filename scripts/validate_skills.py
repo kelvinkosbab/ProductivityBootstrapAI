@@ -36,6 +36,8 @@ def frontmatter(path: Path) -> dict[str, str]:
         m = re.match(r"^([A-Za-z_-]+):\s*(.*)$", line)
         if m:
             fields[m.group(1)] = m.group(2).strip().strip('"')
+    if len(text) > 20000:
+        err(path, f"SKILL.md is {len(text)} chars; Microsoft 365 Copilot caps skill instructions at 20,000")
     body_lines = text[end + 4 :].count("\n")
     if body_lines > 500:
         err(path, f"body is {body_lines} lines; keep SKILL.md under 500")

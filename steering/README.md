@@ -6,6 +6,7 @@ Steering tells an assistant who you are and how you work, so every skill produce
 2. Where they go:
    - **Claude**: paste both into a Project's instructions, or into Settings → Profile (personal preferences). In Claude Code, put them in `~/.claude/CLAUDE.md`.
    - **ChatGPT**: use [`exports/chatgpt-custom-instructions.md`](exports/chatgpt-custom-instructions.md).
-   - **Gemini**: create a Gem with [`exports/gemini-gem.md`](exports/gemini-gem.md).
-   - **Microsoft 365 Copilot**: use [`exports/copilot-instructions.md`](exports/copilot-instructions.md).
+   - **Gemini** (app and CLI): use [`exports/gemini.md`](exports/gemini.md).
+   - **Microsoft 365 Copilot, Agent Builder, GitHub Copilot**: use [`exports/copilot-instructions.md`](exports/copilot-instructions.md).
+   - **Codex**: add them to `~/.codex/AGENTS.md`.
 3. [`guardrails.md`](guardrails.md) is the shared safety baseline. Include it everywhere.
