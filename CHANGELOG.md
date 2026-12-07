@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- CI on every PR: Agent Skills spec validation, `claude plugin validate`, ruff and shellcheck, Python 3.9 and 3.13, installer tests on Linux and macOS bash 3.2, offline link check, gitleaks; exports uploaded as an artifact. Weekly external link check, tag-triggered releases with export zips, Dependabot for actions and CI tools, all actions pinned by SHA.
+
 - Support OpenAI (ChatGPT, Codex), Google (Gemini app, Gemini Enterprise, Gemini CLI), and Microsoft (Microsoft 365 Copilot, Copilot Studio, GitHub Copilot) alongside Claude: `scripts/build_exports.py` builds upload zips in both layouts plus `agents/openai.yaml`, `scripts/install_skills.sh` installs into each agent's skills folder, and `docs/agents/` has a guide per vendor.
 - Replace `package_skills.sh` with `build_exports.py`; the validator now enforces Microsoft's 20,000-character limit.
 - Steering exports updated: Gemini skills replace Gems; Copilot export covers Agent Builder and GitHub Copilot.

@@ -4,7 +4,8 @@
 dist/
   skills/<name>/            Plain skill folders (+ agents/openai.yaml for ChatGPT/Codex UI).
                             Copy into any skills directory: ~/.claude/skills, ~/.agents/skills
-                            (Codex, Gemini CLI, GitHub Copilot), ~/.gemini/skills, ~/.copilot/skills.
+                            (Codex, Gemini CLI, GitHub Copilot), ~/.gemini/skills,
+                            ~/.copilot/skills.
   zip/<name>.zip            Zip with the skill folder at the top. Upload to Claude.ai, ChatGPT,
                             the Gemini app, and Gemini Enterprise.
   zip-root/<name>.zip       Zip with SKILL.md at the archive root. Required by Microsoft 365
@@ -14,6 +15,7 @@ dist/
 
 Standard library only; runs on Python 3.9+.
 """
+
 from __future__ import annotations
 
 import json
@@ -87,7 +89,9 @@ def main() -> int:
                 for f in sorted(out.rglob("*")):
                     if f.is_file():
                         bz.write(f, f"{name}/{f.relative_to(out).as_posix()}")
-                index.append({"name": name, "plugin": plugin["name"], "description": fm["description"]})
+                index.append(
+                    {"name": name, "plugin": plugin["name"], "description": fm["description"]}
+                )
     (DIST / "manifest.json").write_text(json.dumps(index, indent=2) + "\n")
     print(f"✓ exported {len(index)} skills from {len(market['plugins'])} plugins to dist/")
     return 0

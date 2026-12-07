@@ -1,0 +1,8 @@
+# Lint settings for the repo's scripts. This repo is not a Python package.
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+include = ["scripts/*.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]

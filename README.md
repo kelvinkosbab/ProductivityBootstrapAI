@@ -89,7 +89,9 @@ scripts/                          # validate_skills.py, build_exports.py, instal
 
 ## Contributing
 
-Add a skill under the plugin it belongs to, run `python3 scripts/validate_skills.py`, and add it to `docs/catalog.md`. The authoring rules are in [CLAUDE.md](CLAUDE.md).
+Add a skill under the plugin it belongs to, run `python3 scripts/validate_skills.py`, and add it to `docs/catalog.md`. Open a PR: CI checks the skill against the Agent Skills spec and Claude's plugin validator, lints the scripts, tests the installer on macOS and Linux, checks links, and scans for secrets. The authoring rules and how to run the checks locally are in [CLAUDE.md](CLAUDE.md).
+
+Each PR's **skill-exports** artifact holds ready-to-upload zips; tagged releases (`vX.Y.Z`) attach them too.
 
 ## License
 
