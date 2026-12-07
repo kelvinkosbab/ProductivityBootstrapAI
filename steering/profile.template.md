@@ -21,6 +21,15 @@
 - Sheets: Google Sheets / Excel
 - Calendar: Google Calendar / Outlook
 - Chat: Slack / Teams / Google Chat
+- Work tracker: Jira / Linear / Azure DevOps / Asana / Trello / monday.com / ClickUp / Notion
+- Wiki: Confluence / Notion / SharePoint / Google Drive
+- Slides: PowerPoint / Google Slides / Keynote
+
+## Team process
+- Project or team keys:
+- Sprint length and cadence (or Kanban):
+- Estimation: story points / T-shirt / none
+- Definition of ready / done (link or 2 lines):
 - Time zone and working hours:
 
 ## Preferences

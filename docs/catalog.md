@@ -13,9 +13,10 @@ Every skill in the bundle. Each works on pasted text or uploaded files; connecto
 ## docs-pro
 | Skill | What it does | Best with |
 |---|---|---|
-| [`doc-drafter`](../plugins/docs-pro/skills/doc-drafter/SKILL.md) | Notes → memo, one-pager, proposal, decision doc, brief, SOP, announcement | Google Docs or OneDrive connector |
+| [`doc-drafter`](../plugins/docs-pro/skills/doc-drafter/SKILL.md) | Notes → memo, one-pager, proposal, decision doc, brief, SOP, announcement | Google Docs, OneDrive, Confluence, or Notion connector |
 | [`doc-editor`](../plugins/docs-pro/skills/doc-editor/SKILL.md) | Proofread, line edit, structural edit, shorten; delivered as suggestions | Google Docs connector |
 | [`doc-summarizer`](../plugins/docs-pro/skills/doc-summarizer/SKILL.md) | Exec summary, key points, contract/policy summaries, Q&A | any |
+| [`deck-builder`](../plugins/docs-pro/skills/deck-builder/SKILL.md) | Doc or notes → storyline → PowerPoint, Google Slides, or Keynote deck with speaker notes | pptx skill or Slides connector |
 
 ## sheets-pro
 | Skill | What it does | Best with |
@@ -30,3 +31,18 @@ Every skill in the bundle. Each works on pasted text or uploaded files; connecto
 | [`meeting-prep`](../plugins/meetings-pro/skills/meeting-prep/SKILL.md) | One-page brief per meeting from calendar, email, and docs | calendar + mail connectors |
 | [`meeting-notes-to-actions`](../plugins/meetings-pro/skills/meeting-notes-to-actions/SKILL.md) | Notes/transcript → decisions, owners, due dates, follow-up email | any |
 | [`weekly-status-report`](../plugins/meetings-pro/skills/weekly-status-report/SKILL.md) | Weekly update from sent mail, meetings, and docs | connectors |
+
+## work-tracking-pro
+| Skill | What it does | Best with |
+|---|---|---|
+| [`ticket-writer`](../plugins/work-tracking-pro/skills/ticket-writer/SKILL.md) | Bug report, email, or idea → well-formed story, bug, task, or epic; splits epics | Jira, Linear, Azure DevOps, Asana, Trello, monday.com, ClickUp |
+| [`backlog-groomer`](../plugins/work-tracking-pro/skills/backlog-groomer/SKILL.md) | Finds duplicates, stale and not-ready items; proposes fixes and order | tracker connector or CSV export |
+| [`sprint-planner`](../plugins/work-tracking-pro/skills/sprint-planner/SKILL.md) | Capacity and velocity → sprint goal and committed tickets, with risks | tracker + calendar connectors |
+| [`standup-summarizer`](../plugins/work-tracking-pro/skills/standup-summarizer/SKILL.md) | Personal standup and team sprint health from tracker activity | tracker connector |
+| [`sprint-review-and-retro`](../plugins/work-tracking-pro/skills/sprint-review-and-retro/SKILL.md) | Sprint report, demo agenda, retro facilitation and write-up | tracker + Confluence/Notion |
+| [`tracker-query-helper`](../plugins/work-tracking-pro/skills/tracker-query-helper/SKILL.md) | JQL, WIQL, CQL, Linear and GitHub filters, explained | any |
+
+## chat-pro
+| Skill | What it does | Best with |
+|---|---|---|
+| [`channel-catchup`](../plugins/chat-pro/skills/channel-catchup/SKILL.md) | What you missed in Slack, Teams, or Google Chat; drafts replies | Slack MCP, Microsoft 365, Google Chat |

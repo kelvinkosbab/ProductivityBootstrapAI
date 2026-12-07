@@ -1,0 +1,18 @@
+{
+  "name": "monday",
+  "display_name": "monday.com MCP (official, hosted)",
+  "provider": "monday.com",
+  "status": "stable",
+  "description": "Official monday.com server for boards, items, updates, and docs.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.monday.com/mcp"
+  },
+  "setup": [
+    "Add the URL as a connector and sign in with OAuth.",
+    "Alternative: a personal API token as a Bearer token in the Authorization header.",
+    "The /sse endpoint is deprecated."
+  ],
+  "scopes_note": "Account admins can control MCP access with their own OAuth app.",
+  "homepage": "https://developer.monday.com/api-reference/docs/integrate-with-monday-mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "chat-pro",
+  "version": "0.1.0",
+  "description": "Catch up on Slack, Microsoft Teams, and Google Chat channels: what was decided, what needs you, and drafts for your replies.",
+  "author": { "name": "ProductivityBootstrapAI contributors" },
+  "homepage": "https://github.com/kelvinkosbab/ProductivityBootstrapAI",
+  "license": "MIT",
+  "keywords": ["slack", "microsoft-teams", "google-chat", "catch-up"]
+}

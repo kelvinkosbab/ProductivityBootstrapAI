@@ -1,0 +1,9 @@
+{
+  "name": "work-tracking-pro",
+  "version": "0.1.0",
+  "description": "Write tickets, groom backlogs, plan sprints, summarize standups, and run sprint reviews and retros in Jira, Confluence, Linear, Asana, Azure DevOps, Trello, monday.com, ClickUp, or Notion.",
+  "author": { "name": "ProductivityBootstrapAI contributors" },
+  "homepage": "https://github.com/kelvinkosbab/ProductivityBootstrapAI",
+  "license": "MIT",
+  "keywords": ["jira", "confluence", "linear", "asana", "azure-devops", "sprint-planning", "agile", "scrum"]
+}

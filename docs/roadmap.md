@@ -13,11 +13,15 @@ Ranked by how much time each saves a typical knowledge worker, and how safely an
 - **sheets-pro / `report-from-sheet`**: turn a sheet into a written weekly or monthly report with charts.
 - **meetings-pro / `scheduling-assistant`**: find times across calendars and draft the invite or reply with options.
 - **meetings-pro / `agenda-builder`**: build an agenda from open threads and last meeting's actions.
+- **work-tracking-pro / `release-notes-writer`**: turn a sprint's done tickets into customer-facing and internal release notes.
+- **work-tracking-pro / `roadmap-builder`**: quarter roadmap from epics, with a Confluence/Notion page and a slide.
+- **work-tracking-pro / `incident-postmortem`**: timeline from chat and tickets, blameless write-up, follow-up tickets.
+- **chat-pro / `announcement-writer`**: channel announcements and thread replies tuned for Slack and Teams.
 - **cross-cutting / `daily-brief`**: morning brief combining inbox-triage, meeting-prep, and follow-up-tracker.
 - **cross-cutting / `apps-script-helper`** and **`office-scripts-helper`**: small automations for Sheets (Apps Script) and Excel (Office Scripts / VBA).
 
 ## Packaging and tooling
 - `install.sh` like AppBootstrapAI: write steering into Claude, ChatGPT export text, and a Cowork-ready folder in one step.
 - Evals per skill: sample inboxes, docs, and sheets with expected outputs, run with skill-creator-style benchmarks.
-- More MCP recipes: Slack, Notion, Zoom/Meet transcripts, Todoist/Asana.
+- More MCP recipes: Smartsheet, Wrike, Shortcut, Zoom and Meet transcripts, Todoist, Airtable, Miro.
 - Publish to the Anthropic plugin directory once the skills are stable.

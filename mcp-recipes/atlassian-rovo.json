@@ -1,0 +1,19 @@
+{
+  "name": "atlassian-rovo",
+  "display_name": "Atlassian Rovo MCP server (official, hosted)",
+  "provider": "atlassian",
+  "status": "stable",
+  "description": "Atlassian's hosted server for Jira, Jira Service Management, Confluence, Bitbucket, Goals, Projects, and Loom. Respects each user's existing Atlassian permissions.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.atlassian.com/v2/mcp"
+  },
+  "setup": [
+    "Claude apps: Settings → Connectors (or Extensions) → search 'Atlassian' and connect.",
+    "Claude Code: claude mcp add --transport http atlassian https://mcp.atlassian.com/v2/mcp, then /mcp to sign in.",
+    "Sign in with OAuth 2.1 and pick the Atlassian site. API-token auth is optional and controlled by your org admin.",
+    "The v1 endpoint switches to v2 tools on March 1, 2027; use v2 for new setups."
+  ],
+  "scopes_note": "Access follows your Jira and Confluence permissions. Admins can review usage in the audit log.",
+  "homepage": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/"
+}

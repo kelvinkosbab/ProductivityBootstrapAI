@@ -13,12 +13,11 @@ Most assistants now ship first-party connectors. Check these before installing a
 
 ## When you need more: MCP servers
 
-| You use | Recipe | Notes |
-|---|---|---|
-| Google Workspace, and can join Google's developer preview | [`google-workspace-official`](../mcp-recipes/google-workspace-official.json) | Hosted by Google, one server per product |
-| Google Workspace, any account | [`google-workspace-community`](../mcp-recipes/google-workspace-community.json) | Local, one server for everything, `--read-only` mode |
-| Microsoft 365, personal or small team | [`microsoft-365-softeria`](../mcp-recipes/microsoft-365-softeria.json) | Local, device-code sign-in |
-| Microsoft 365, IT-managed | [`microsoft-agent-365`](../mcp-recipes/microsoft-agent-365.json) | Hosted by Microsoft, admin-governed |
+Each tool's best connection and recipe are listed in [supported-tools.md](supported-tools.md). Most vendors now host an official server you add by URL with an OAuth sign-in:
+
+- **Claude apps**: Settings → Connectors → add from the directory, or Add custom connector with the recipe's URL.
+- **Claude Code**: `claude mcp add --transport http <name> <url>`, then `/mcp` to sign in.
+- **Other clients**: add the recipe's `config` block to the client's MCP settings.
 
 ## Safety
 

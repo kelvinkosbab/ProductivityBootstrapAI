@@ -1,0 +1,18 @@
+{
+  "name": "slack",
+  "display_name": "Slack MCP server (official, hosted)",
+  "provider": "slack",
+  "status": "stable",
+  "description": "Official Slack server: search messages and files, read channels and threads, draft or send messages, and read or write canvases and lists.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.slack.com/mcp"
+  },
+  "setup": [
+    "Claude apps: connect Slack from Connectors (a partner client backed by a registered Slack app).",
+    "Custom clients need a Slack app (Marketplace or internal) with OAuth client ID and secret; dynamic client registration isn't supported.",
+    "Workspace admins approve and manage MCP client integrations."
+  ],
+  "scopes_note": "Skills here only draft messages; keep send permission off unless you need it.",
+  "homepage": "https://docs.slack.dev/ai/slack-mcp-server/"
+}

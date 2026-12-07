@@ -1,9 +1,20 @@
 {
   "name": "docs-pro",
   "version": "0.1.0",
-  "description": "Draft memos, briefs, and proposals from notes, edit and tighten documents as suggestions, and summarize long docs in Google Docs or Word.",
-  "author": { "name": "ProductivityBootstrapAI contributors" },
+  "description": "Draft memos, briefs, and proposals from notes, build slide decks, edit documents as suggestions, and summarize long docs in Google Docs, Word, Confluence, Notion, PowerPoint, or Slides.",
+  "author": {
+    "name": "ProductivityBootstrapAI contributors"
+  },
   "homepage": "https://github.com/kelvinkosbab/ProductivityBootstrapAI",
   "license": "MIT",
-  "keywords": ["documents", "google-docs", "word", "writing"]
+  "keywords": [
+    "documents",
+    "google-docs",
+    "word",
+    "writing",
+    "powerpoint",
+    "google-slides",
+    "confluence",
+    "notion"
+  ]
 }
