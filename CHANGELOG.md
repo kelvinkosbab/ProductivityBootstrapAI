@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `sheets-pro` adds `sheet-builder`, `pivot-and-dashboard`, `report-from-sheet`, `spreadsheet-automation` (Apps Script, Office Scripts with Power Automate, VBA, with tested snippets), and `sheet-data-connector` (IMPORTRANGE, Power Query, Connected Sheets, Jira Cloud for Sheets, add-ons). Starter packs updated.
+
 - One-prompt onboarding: `START-HERE.md` playbook any assistant can follow, `llms.txt`, a copy-paste prompt at the top of the README, starter packs by role, and a `getting-started` plugin with a `productivity-onboarding` skill.
 - Releases now attach one zip per skill (`<skill>.zip`, and `<skill>-m365.zip` for Microsoft 365 Copilot) so onboarding can link straight to downloads.
 

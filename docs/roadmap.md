@@ -9,8 +9,6 @@ Ranked by how much time each saves a typical knowledge worker, and how safely an
 - **docs-pro / `doc-to-slides`**: turn a doc into a slide outline (Google Slides / PowerPoint).
 - **docs-pro / `template-filler`**: fill a company template (offer letter, SOW, report) from a sheet row or notes, mail-merge style.
 - **docs-pro / `doc-comment-resolver`**: work through open comments in a Google Doc or Word file and propose a reply or edit for each.
-- **sheets-pro / `sheet-builder`**: design a tracker or budget from a description: tabs, headers, validation, conditional formatting, formulas.
-- **sheets-pro / `report-from-sheet`**: turn a sheet into a written weekly or monthly report with charts.
 - **meetings-pro / `scheduling-assistant`**: find times across calendars and draft the invite or reply with options.
 - **meetings-pro / `agenda-builder`**: build an agenda from open threads and last meeting's actions.
 - **work-tracking-pro / `release-notes-writer`**: turn a sprint's done tickets into customer-facing and internal release notes.
@@ -18,7 +16,8 @@ Ranked by how much time each saves a typical knowledge worker, and how safely an
 - **work-tracking-pro / `incident-postmortem`**: timeline from chat and tickets, blameless write-up, follow-up tickets.
 - **chat-pro / `announcement-writer`**: channel announcements and thread replies tuned for Slack and Teams.
 - **cross-cutting / `daily-brief`**: morning brief combining inbox-triage, meeting-prep, and follow-up-tracker.
-- **cross-cutting / `apps-script-helper`** and **`office-scripts-helper`**: small automations for Sheets (Apps Script) and Excel (Office Scripts / VBA).
+
+- **sheets-pro / `spreadsheet-models`**: forecasts, scenarios, and what-if tables (Goal Seek, data tables) with assumptions on their own tab.
 
 ## Packaging and tooling
 - `install.sh` like AppBootstrapAI: write steering into Claude, ChatGPT export text, and a Cowork-ready folder in one step.

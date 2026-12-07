@@ -27,10 +27,10 @@ Pick one pack by role, then swap a skill if their biggest time sink points elsew
 - **Try tomorrow**: "Write my standup" · "Write a JQL for my open bugs" · "File a bug from this Slack thread"
 
 ## Operations, finance, or analyst
-- **Skills**: `spreadsheet-analyst`, `formula-helper`, `data-cleanup` (plugin: sheets-pro)
+- **Skills**: `spreadsheet-analyst`, `pivot-and-dashboard`, `report-from-sheet` (plugin: sheets-pro). Add `spreadsheet-automation` and `sheet-data-connector` for anyone who copy-pastes data every week.
 - **Connect**: Google Drive or OneDrive
 - **First win**: answer one real question about a spreadsheet they're working on
-- **Try tomorrow**: "Clean up this contact list" · "Write a formula that…" · "Which region grew fastest last quarter?"
+- **Try tomorrow**: "Build a dashboard for this sheet" · "Write this month's report from this sheet" · "Automatically email me overdue items every Monday"
 
 ## Executive or executive assistant
 - **Skills**: `inbox-triage`, `meeting-prep`, `email-thread-summarizer`
@@ -45,10 +45,10 @@ Pick one pack by role, then swap a skill if their biggest time sink points elsew
 - **Try tomorrow**: "Tighten this doc" · "Turn this doc into slides" · "Draft an announcement for…"
 
 ## Student, freelancer, or small business
-- **Skills**: `inbox-triage`, `doc-drafter`, `formula-helper`
+- **Skills**: `inbox-triage`, `doc-drafter`, `sheet-builder`
 - **Connect**: email
 - **First win**: triage the inbox and draft replies
-- **Try tomorrow**: "Draft a proposal from these notes" · "Write a formula to total my invoices by month" · "What do I need to deal with today?"
+- **Try tomorrow**: "Draft a proposal from these notes" · "Build me a sheet to track invoices and payments" · "What do I need to deal with today?"
 
 ## Everyone, whatever the role
 - `productivity-onboarding` (plugin: getting-started), so they can ask "what else can you help me with?" any time.
