@@ -1,0 +1,19 @@
+{
+  "name": "microsoft-365-softeria",
+  "display_name": "Microsoft 365 MCP (softeria/ms-365-mcp-server)",
+  "provider": "community",
+  "status": "stable",
+  "description": "Open-source Microsoft Graph server: Outlook mail and calendar, OneDrive files, Excel workbooks, OneNote, To Do, Planner, and contacts. With --org-mode it adds Teams, SharePoint, and shared mailboxes for work or school accounts.",
+  "config": {
+    "command": "npx",
+    "args": ["-y", "@softeria/ms-365-mcp-server"]
+  },
+  "setup": [
+    "Personal Microsoft accounts work as-is. Work or school accounts: add \"--org-mode\" to args; your tenant admin may need to consent to the app.",
+    "Sign in with the device code flow: call the login tool, or run npx @softeria/ms-365-mcp-server --login, then open the URL and enter the code.",
+    "Word documents are reached as OneDrive files; editing .docx content works best combined with a docx skill.",
+    "Check your organization's policy before connecting third-party apps to a work tenant."
+  ],
+  "scopes_note": "Grant only the Graph permissions the skills you use need (Mail.Read for triage; Mail.ReadWrite to save drafts).",
+  "homepage": "https://www.npmjs.com/package/@softeria/ms-365-mcp-server"
+}

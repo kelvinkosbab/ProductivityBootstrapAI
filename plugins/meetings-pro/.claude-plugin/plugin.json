@@ -1,0 +1,9 @@
+{
+  "name": "meetings-pro",
+  "version": "0.1.0",
+  "description": "Prep for meetings from your calendar, email, and docs, turn notes into action items, and write weekly status reports.",
+  "author": { "name": "ProductivityBootstrapAI contributors" },
+  "homepage": "https://github.com/kelvinkosbab/ProductivityBootstrapAI",
+  "license": "MIT",
+  "keywords": ["meetings", "calendar", "notes", "status-report"]
+}

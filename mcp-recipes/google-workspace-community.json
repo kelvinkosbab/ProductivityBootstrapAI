@@ -1,0 +1,24 @@
+{
+  "name": "google-workspace-community",
+  "display_name": "Google Workspace MCP (taylorwilsdon/google_workspace_mcp)",
+  "provider": "community",
+  "status": "stable",
+  "description": "Popular open-source server covering Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks, Contacts, Chat, and Apps Script. Runs locally with uvx; good when you can't join Google's developer preview or want one server for everything.",
+  "config": {
+    "command": "uvx",
+    "args": ["workspace-mcp", "--tool-tier", "core"],
+    "env": {
+      "GOOGLE_OAUTH_CLIENT_ID": "<your-client-id>",
+      "GOOGLE_OAUTH_CLIENT_SECRET": "<your-client-secret>"
+    }
+  },
+  "setup": [
+    "Requires Python 3.11+ and uv.",
+    "Create a Desktop OAuth client in Google Cloud Console and enable the APIs you'll use.",
+    "Limit the surface: --tools gmail drive calendar docs sheets, or --read-only while you evaluate.",
+    "Tool tiers: core (default here), extended, complete. More tools cost more context.",
+    "Keep the client secret in your MCP client's env config, never in this repo."
+  ],
+  "scopes_note": "Use --read-only for triage and summaries; drop it only for skills that create drafts, docs, or sheet tabs.",
+  "homepage": "https://github.com/taylorwilsdon/google_workspace_mcp"
+}

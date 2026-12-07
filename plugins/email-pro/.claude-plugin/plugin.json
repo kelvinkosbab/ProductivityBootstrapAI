@@ -1,0 +1,9 @@
+{
+  "name": "email-pro",
+  "version": "0.1.0",
+  "description": "Triage an inbox, draft replies in your voice, summarize long threads, and track follow-ups in Gmail or Outlook.",
+  "author": { "name": "ProductivityBootstrapAI contributors" },
+  "homepage": "https://github.com/kelvinkosbab/ProductivityBootstrapAI",
+  "license": "MIT",
+  "keywords": ["email", "gmail", "outlook", "productivity"]
+}

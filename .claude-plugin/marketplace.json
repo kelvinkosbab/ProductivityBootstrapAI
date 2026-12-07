@@ -1,0 +1,29 @@
+{
+  "name": "productivity-bootstrap-ai",
+  "description": "Skills for everyday office work with AI: email, documents, spreadsheets, and meetings across Google Workspace and Microsoft 365.",
+  "owner": {
+    "name": "Kelvin Kosbab"
+  },
+  "plugins": [
+    {
+      "name": "email-pro",
+      "source": "./plugins/email-pro",
+      "description": "Triage an inbox, draft replies in your voice, summarize long threads, and track follow-ups in Gmail or Outlook."
+    },
+    {
+      "name": "docs-pro",
+      "source": "./plugins/docs-pro",
+      "description": "Draft memos, briefs, and proposals from notes, edit and tighten documents as suggestions, and summarize long docs in Google Docs or Word."
+    },
+    {
+      "name": "sheets-pro",
+      "source": "./plugins/sheets-pro",
+      "description": "Analyze spreadsheets, write and explain formulas that work in both Google Sheets and Excel, and clean messy data safely."
+    },
+    {
+      "name": "meetings-pro",
+      "source": "./plugins/meetings-pro",
+      "description": "Prep for meetings from your calendar, email, and docs, turn notes into action items, and write weekly status reports."
+    }
+  ]
+}

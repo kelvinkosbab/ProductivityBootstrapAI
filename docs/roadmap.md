@@ -1,0 +1,23 @@
+# Roadmap
+
+Ranked by how much time each saves a typical knowledge worker, and how safely an assistant can do it today.
+
+## Next skills
+- **email-pro / `newsletter-digest`**: one weekly digest of newsletters and FYI mail, then bulk-archive on approval.
+- **email-pro / `email-rules-builder`**: propose Gmail filters or Outlook rules from triage patterns.
+- **email-pro / `out-of-office-catchup`**: a structured "while you were out" report across mail, docs, and calendar.
+- **docs-pro / `doc-to-slides`**: turn a doc into a slide outline (Google Slides / PowerPoint).
+- **docs-pro / `template-filler`**: fill a company template (offer letter, SOW, report) from a sheet row or notes, mail-merge style.
+- **docs-pro / `doc-comment-resolver`**: work through open comments in a Google Doc or Word file and propose a reply or edit for each.
+- **sheets-pro / `sheet-builder`**: design a tracker or budget from a description: tabs, headers, validation, conditional formatting, formulas.
+- **sheets-pro / `report-from-sheet`**: turn a sheet into a written weekly or monthly report with charts.
+- **meetings-pro / `scheduling-assistant`**: find times across calendars and draft the invite or reply with options.
+- **meetings-pro / `agenda-builder`**: build an agenda from open threads and last meeting's actions.
+- **cross-cutting / `daily-brief`**: morning brief combining inbox-triage, meeting-prep, and follow-up-tracker.
+- **cross-cutting / `apps-script-helper`** and **`office-scripts-helper`**: small automations for Sheets (Apps Script) and Excel (Office Scripts / VBA).
+
+## Packaging and tooling
+- `install.sh` like AppBootstrapAI: write steering into Claude, ChatGPT export text, and a Cowork-ready folder in one step.
+- Evals per skill: sample inboxes, docs, and sheets with expected outputs, run with skill-creator-style benchmarks.
+- More MCP recipes: Slack, Notion, Zoom/Meet transcripts, Todoist/Asana.
+- Publish to the Anthropic plugin directory once the skills are stable.

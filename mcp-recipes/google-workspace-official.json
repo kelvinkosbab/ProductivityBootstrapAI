@@ -1,0 +1,26 @@
+{
+  "name": "google-workspace-official",
+  "display_name": "Google Workspace MCP servers (official, hosted)",
+  "provider": "google",
+  "status": "developer-preview",
+  "description": "Google's remote MCP servers, one per product, over Streamable HTTP with OAuth 2.0. Covers Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, and People. Requires membership in the Google Workspace Developer Preview Program.",
+  "config": {
+    "gmail": { "url": "https://gmailmcp.googleapis.com/mcp/v1" },
+    "drive": { "url": "https://drivemcp.googleapis.com/mcp/v1" },
+    "docs": { "url": "https://docsmcp.googleapis.com/mcp/v1" },
+    "sheets": { "url": "https://sheetsmcp.googleapis.com/mcp/v1" },
+    "slides": { "url": "https://slidesmcp.googleapis.com/mcp/v1" },
+    "calendar": { "url": "https://calendarmcp.googleapis.com/mcp/v1" },
+    "chat": { "url": "https://chatmcp.googleapis.com/mcp/v1" },
+    "people": { "url": "https://people.googleapis.com/mcp/v1" }
+  },
+  "setup": [
+    "In a Google Cloud project, enable each product API you need and its MCP service (for example gmailmcp.googleapis.com).",
+    "Configure the OAuth consent screen and add only the scopes for the products you'll use.",
+    "Create an OAuth 2.0 client of type Web application. For Claude, add the redirect URI https://claude.ai/api/mcp/auth_callback.",
+    "In Claude: Settings → Connectors → Add custom connector. Use one server URL per product and put the client ID and secret under Advanced settings.",
+    "Clients need access_type=offline to get a refresh token; otherwise you'll sign in again when the token expires."
+  ],
+  "scopes_note": "Start read-only (gmail.readonly, drive.readonly, calendar.readonly) and add write scopes only when a skill needs them.",
+  "homepage": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+}
