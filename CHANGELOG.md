@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add `design-pro` (`design-brief-writer`, `brand-graphics-maker`, `design-reviewer`, `design-handoff`, `whiteboard-synthesizer`) and `presentation-coach` in `docs-pro`; `deck-builder` now covers each slide app and what breaks between them.
+- Add recipes for Figma, Canva, Adobe for creativity, Miro, Gamma, Pitch, Keynote, and Sketch, and a design starter pack.
+
 - Add `shared-inbox-manager` to `email-pro`, with recipes for Front, Missive, and Help Scout and a customer support starter pack.
 - Add email recipes for Apple Mail, Superhuman, Zoho Mail, Spark, and Thunderbird.
 

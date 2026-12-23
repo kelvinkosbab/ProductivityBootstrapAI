@@ -1,6 +1,6 @@
 {
   "name": "productivity-bootstrap-ai",
-  "description": "Skills for everyday work with AI: email, documents, spreadsheets, slides, meetings, chat, sprint planning, and cloud costs and data across Google Workspace, Microsoft 365, AWS Quick, AWS, Google Cloud, Atlassian, and popular work trackers.",
+  "description": "Skills for everyday work with AI: email, documents, spreadsheets, slides, design, meetings, chat, sprint planning, and cloud costs and data across Google Workspace, Microsoft 365, AWS Quick, AWS, Google Cloud, Atlassian, and popular work trackers.",
   "owner": {
     "name": "Kelvin Kosbab"
   },
@@ -18,7 +18,7 @@
     {
       "name": "docs-pro",
       "source": "./plugins/docs-pro",
-      "description": "Draft memos, briefs, and proposals from notes, build slide decks, edit documents as suggestions, and summarize long docs in Google Docs, Word, Confluence, Notion, PowerPoint, or Slides."
+      "description": "Draft memos, briefs, and proposals from notes, build slide decks, prepare to present, edit documents as suggestions, and summarize long docs in Google Docs, Word, Confluence, Notion, PowerPoint, Google Slides, or Keynote."
     },
     {
       "name": "sheets-pro",
@@ -39,6 +39,11 @@
       "name": "chat-pro",
       "source": "./plugins/chat-pro",
       "description": "Catch up on Slack, Microsoft Teams, and Google Chat: what was decided, what needs you, and drafts for your replies."
+    },
+    {
+      "name": "design-pro",
+      "source": "./plugins/design-pro",
+      "description": "Write design briefs, make on-brand graphics, review designs, hand Figma files to developers, and turn whiteboards into decisions, with Figma, Canva, Adobe, Miro, FigJam, and Sketch."
     },
     {
       "name": "cloud-pro",

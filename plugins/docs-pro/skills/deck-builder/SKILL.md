@@ -1,6 +1,6 @@
 ---
 name: deck-builder
-description: Turns a document, notes, data, or an outline into a clear slide deck with a storyline, one message per slide, speaker notes, and simple charts, for PowerPoint, Google Slides, or Keynote. Use when the user asks for slides, a deck, a presentation, a pitch, a QBR or all-hands deck, or to turn a doc or report into slides, or to tighten an existing deck.
+description: Turns a document, notes, data, or an outline into a clear slide deck with a storyline, one message per slide, speaker notes, and simple charts, for PowerPoint, Google Slides, Keynote, Figma Slides, or Canva. Use when the user asks for slides, a deck, a presentation, a pitch, a QBR or all-hands deck, or to turn a doc or report into slides, or to tighten an existing deck.
 license: MIT
 metadata:
   author: ProductivityBootstrapAI contributors
@@ -26,9 +26,17 @@ Write the deck as 5 to 12 headlines first, and show them to the user before buil
 
 ## 3. Deliver
 
+Ask which app they present from, then load `references/slide-apps.md` for how to work with it, what each connection needs, and what breaks when a deck moves between apps.
+
 - **PowerPoint**: create a `.pptx` (use a pptx skill if the environment has one), with real title placeholders so the outline view and accessibility work.
-- **Google Slides**: with a Drive/Slides connector, create the deck in the folder the user names.
-- **Keynote or no tooling**: return the outline as Markdown with slide titles, bullets, chart specs, and speaker notes; it imports cleanly into most tools.
+- **Google Slides**: with a Slides connector, edit a copy of their template or a blank deck in the folder they name. Otherwise, make a `.pptx` and have them open it in Slides.
+- **Keynote**: with Keynote's connection on a Mac, edit the open deck after they save a copy. Otherwise, make a `.pptx`, which Keynote opens.
+- **Figma Slides, Canva, Gamma, or Pitch**: use the connector if they have one. Tell them before spending credits.
+- **No tooling**: return the outline as Markdown with slide titles, bullets, chart specs, and speaker notes.
+
+Then look at every finished slide as an image if you can, and fix text that overflows, tiny text, and empty placeholders. If you can't see them, say so and ask the user to check. Sharing or publishing the deck needs their go-ahead.
+
+For speaker notes, timing, and practice, offer `presentation-coach`.
 
 ## Tightening an existing deck
 

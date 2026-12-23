@@ -1,0 +1,19 @@
+{
+  "name": "miro",
+  "display_name": "Miro MCP server (official, hosted)",
+  "provider": "miro",
+  "status": "stable",
+  "description": "Official Miro server: read, search, and summarize boards, build boards and diagrams, and work with comments. Works on every Miro plan, including free teams.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.miro.com/"
+  },
+  "setup": [
+    "Claude or ChatGPT: find Miro in the connector or plugin directory and sign in.",
+    "Other assistants: add the URL and sign in. Don't add both a Miro plugin and the URL, or tools appear twice.",
+    "At sign-in, choose the team that holds your board. For access errors, sign in again and check the team.",
+    "Enterprise: an admin controls access."
+  ],
+  "scopes_note": "Follows your board permissions. Have it write in a new frame, not over people's notes.",
+  "homepage": "https://developers.miro.com/docs/miro-mcp"
+}

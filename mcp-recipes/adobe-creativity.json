@@ -1,0 +1,18 @@
+{
+  "name": "adobe-creativity",
+  "display_name": "Adobe for creativity (official, hosted)",
+  "provider": "adobe",
+  "status": "stable",
+  "description": "Adobe's official connector for everyday creative work with Express, Photoshop, Lightroom, Illustrator, Firefly, Premiere, InDesign, Stock, and Acrobat features: templates, photo edits, resizing, and PDFs.",
+  "config": {
+    "type": "http",
+    "url": "https://adobe-creativity.adobe.io/mcp"
+  },
+  "setup": [
+    "Claude: find Adobe in the connector directory and add it. This is the surest way, since the URL above comes from connector directories, not an Adobe setup page.",
+    "Sign in with a free or paid Adobe account to reach your own files and more features.",
+    "It doesn't do everything the full desktop apps can."
+  ],
+  "scopes_note": "Tell it which files to use, and keep the originals. Generated images may use Adobe credits.",
+  "homepage": "https://claude.com/connectors/adobe-creativity"
+}

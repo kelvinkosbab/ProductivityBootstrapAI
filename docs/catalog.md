@@ -22,7 +22,8 @@ Every skill in the bundle. Each works on pasted text or uploaded files; connecto
 | [`doc-drafter`](../plugins/docs-pro/skills/doc-drafter/SKILL.md) | Notes → memo, one-pager, proposal, decision doc, brief, SOP, announcement | Google Docs, OneDrive, Confluence, or Notion connector |
 | [`doc-editor`](../plugins/docs-pro/skills/doc-editor/SKILL.md) | Proofread, line edit, structural edit, shorten; delivered as suggestions | Google Docs connector |
 | [`doc-summarizer`](../plugins/docs-pro/skills/doc-summarizer/SKILL.md) | Exec summary, key points, contract/policy summaries, Q&A | any |
-| [`deck-builder`](../plugins/docs-pro/skills/deck-builder/SKILL.md) | Doc or notes → storyline → PowerPoint, Google Slides, or Keynote deck with speaker notes | pptx skill or Slides connector |
+| [`deck-builder`](../plugins/docs-pro/skills/deck-builder/SKILL.md) | Doc or notes → storyline → PowerPoint, Google Slides, Keynote, Figma Slides, or Canva deck with speaker notes | pptx skill, or a slide app connector |
+| [`presentation-coach`](../plugins/docs-pro/skills/presentation-coach/SKILL.md) | Speaker notes, timing, likely questions, and practice for a talk or pitch | any |
 
 ## sheets-pro
 | Skill | What it does | Best with |
@@ -57,6 +58,15 @@ Every skill in the bundle. Each works on pasted text or uploaded files; connecto
 | Skill | What it does | Best with |
 |---|---|---|
 | [`channel-catchup`](../plugins/chat-pro/skills/channel-catchup/SKILL.md) | What you missed in Slack, Teams, or Google Chat; drafts replies | Slack MCP, Microsoft 365, Google Chat |
+
+## design-pro
+| Skill | What it does | Best with |
+|---|---|---|
+| [`design-brief-writer`](../plugins/design-pro/skills/design-brief-writer/SKILL.md) | Rough request → clear brief: goal, audience, copy, sizes, dates, approver | any |
+| [`brand-graphics-maker`](../plugins/design-pro/skills/brand-graphics-maker/SKILL.md) | Social posts, flyers, and banners, resized for each place | Canva, Adobe, or Figma connector |
+| [`design-reviewer`](../plugins/design-pro/skills/design-reviewer/SKILL.md) | Prioritized feedback on a design, accessibility checks, and comment sorting | screenshot, or Figma connector |
+| [`design-handoff`](../plugins/design-pro/skills/design-handoff/SKILL.md) | Figma or Sketch design → build spec, copy table, missing states, tickets | Figma or Sketch connector |
+| [`whiteboard-synthesizer`](../plugins/design-pro/skills/whiteboard-synthesizer/SKILL.md) | Miro, FigJam, or photo of sticky notes → themes, decisions, next steps; plans workshops | Miro or Figma connector |
 
 ## cloud-pro
 | Skill | What it does | Best with |

@@ -1,0 +1,20 @@
+{
+  "name": "keynote",
+  "display_name": "Keynote on Mac (official, local, beta)",
+  "provider": "apple",
+  "status": "beta",
+  "description": "Apple's built-in connection that lets an assistant on the same Mac read and edit the presentations open in Keynote. Pages and Numbers have the same feature.",
+  "config": {
+    "type": "http",
+    "url": "<address from Keynote's Copy URL button>"
+  },
+  "setup": [
+    "You need Keynote 16 or later, macOS 27 or later, and an Apple Creator Studio subscription.",
+    "Open a presentation, then Keynote → Settings → General → Allow external assistants to connect to Keynote.",
+    "Click Copy URL and paste it into your assistant's connector settings.",
+    "When the assistant first connects, click Allow and approve with Touch ID or your password.",
+    "No subscription? Have your assistant make a .pptx file and open it in Keynote."
+  ],
+  "scopes_note": "The assistant gets full access to every open presentation, so close the others and save a copy first. Remove access under Settings → General → Show Connections.",
+  "homepage": "https://support.apple.com/guide/keynote/connect-external-agents-to-keynote-tan59af18df1/mac"
+}

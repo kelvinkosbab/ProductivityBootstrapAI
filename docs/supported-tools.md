@@ -38,6 +38,30 @@ Use [`shared-inbox-manager`](../plugins/email-pro/skills/shared-inbox-manager/SK
 | AWS Quick documents and spaces, including Quick Docs (preview) | Quick's MCP server (preview; AWS documents Kiro CLI only) | [`aws-quick`](../mcp-recipes/aws-quick.json) |
 | Notion | Notion's hosted MCP | [`notion`](../mcp-recipes/notion.json) |
 
+## Presentations
+
+[`deck-builder`](../plugins/docs-pro/skills/deck-builder/SKILL.md) has a [guide to each slide app](../plugins/docs-pro/skills/deck-builder/references/slide-apps.md).
+
+| Tool | Best connection | Recipe |
+|---|---|---|
+| PowerPoint | An add-in inside the app (Microsoft Copilot, [Claude](https://claude.com/docs/office-agents/powerpoint), or [ChatGPT](https://help.openai.com/en/articles/20001242-chatgpt-for-powerpoint)); Work IQ's Office document tools (preview); or a `.pptx` file | `microsoft-work-iq` |
+| Google Slides | Google's official MCP server (developer preview; edits existing decks); or upload a `.pptx` | `google-workspace-official` |
+| Keynote on Mac | Apple's built-in connection (beta; Creator Studio subscription and macOS 27); or a `.pptx` file | [`keynote`](../mcp-recipes/keynote.json) |
+| Figma Slides | Official Figma MCP | [`figma`](../mcp-recipes/figma.json) |
+| Gamma | Official Gamma MCP | [`gamma`](../mcp-recipes/gamma.json) |
+| Pitch | Official Pitch MCP | [`pitch`](../mcp-recipes/pitch.json) |
+
+## Design and whiteboards
+
+| Tool | Best connection | Recipe |
+|---|---|---|
+| Figma, FigJam | Official Figma MCP | [`figma`](../mcp-recipes/figma.json) |
+| Canva | Official Canva MCP | [`canva`](../mcp-recipes/canva.json) |
+| Adobe Express, Photoshop, Illustrator, Firefly, Acrobat, and more | Adobe for creativity connector | [`adobe-creativity`](../mcp-recipes/adobe-creativity.json) |
+| Miro | Official Miro MCP | [`miro`](../mcp-recipes/miro.json) |
+| Sketch | Built into the Sketch Mac app | [`sketch`](../mcp-recipes/sketch.json) |
+| Penpot | [Official Penpot MCP](https://github.com/penpot/penpot/tree/develop/mcp); needs some technical setup | — |
+
 ## Work tracking and sprint planning
 
 | Tool | Best connection | Recipe |

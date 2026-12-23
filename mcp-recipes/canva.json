@@ -1,0 +1,20 @@
+{
+  "name": "canva",
+  "display_name": "Canva MCP server (official, hosted)",
+  "provider": "canva",
+  "status": "stable",
+  "description": "Official Canva server: create and edit designs, search folders, comment, and export to PDF, PNG, JPG, PPTX, or MP4.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.canva.com/mcp"
+  },
+  "setup": [
+    "Claude or ChatGPT: find Canva in the connector directory and sign in.",
+    "This is the surest way, since we could not open Canva's own setup page to confirm the URL.",
+    "Other assistants: add the URL and complete Canva's sign-in.",
+    "Brand kits, brand templates, autofill, and resizing need Canva Pro or above.",
+    "Company accounts: a Canva admin may need to allow AI connectors."
+  ],
+  "scopes_note": "It can edit designs and publish brand templates, so approve each change, and work on a copy.",
+  "homepage": "https://www.canva.dev/docs/mcp/"
+}
