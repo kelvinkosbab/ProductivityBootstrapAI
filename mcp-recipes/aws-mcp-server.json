@@ -1,0 +1,27 @@
+{
+  "name": "aws-mcp-server",
+  "display_name": "AWS MCP Server (official, hosted)",
+  "provider": "aws",
+  "status": "stable",
+  "description": "Amazon's hosted server for AWS: look up documentation, use AWS skills, and call AWS APIs (Athena, CloudWatch, S3, and others) with your own AWS permissions. Part of the Agent Toolkit for AWS.",
+  "config": {
+    "command": "uvx",
+    "args": [
+      "mcp-proxy-for-aws-cli@latest",
+      "https://aws-mcp.us-east-1.api.aws/mcp",
+      "--profile",
+      "<your-read-only-profile>",
+      "--metadata",
+      "AWS_REGION=us-east-1"
+    ]
+  },
+  "setup": [
+    "Easiest (browser sign-in): add https://aws-mcp.us-east-1.api.aws/mcp as a custom connector. Claude Desktop, Cursor, VS Code, and Codex need ?oauth=initialize at the end. An admin first attaches the AWSMCPSignInOAuthAccessPolicy managed policy to your role.",
+    "Claude Code: claude mcp add aws-mcp https://aws-mcp.us-east-1.api.aws/mcp --transport http",
+    "To use the config above instead: install uv and AWS CLI 2.32 or later, sign in with aws login, and replace <your-read-only-profile>.",
+    "Remove any older aws-api-mcp-server or aws-knowledge-mcp-server entries first; they conflict.",
+    "For building on AWS, add Amazon's own skills: /plugin install aws-core@claude-plugins-official, or see https://github.com/aws/agent-toolkit-for-aws."
+  ],
+  "scopes_note": "It can do whatever your AWS identity can, including change and delete, so sign in with a read-only role. The proxy's --read-only flag also hides tools that can write, but IAM permissions are the real limit. Admins can target assistant traffic with the aws:ViaAWSMCPService condition key.",
+  "homepage": "https://docs.aws.amazon.com/agent-toolkit/latest/userguide/getting-started-aws-mcp-server.html"
+}

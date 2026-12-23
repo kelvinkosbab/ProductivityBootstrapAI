@@ -1,0 +1,9 @@
+{
+  "name": "amazon-pro",
+  "version": "0.1.0",
+  "description": "Set up AWS Quick (formerly Amazon Quick), build flows, agents, and skills in it, and plan the move off Amazon WorkMail before it closes on March 31, 2027.",
+  "author": { "name": "ProductivityBootstrapAI contributors" },
+  "homepage": "https://github.com/kelvinkosbab/ProductivityBootstrapAI",
+  "license": "MIT",
+  "keywords": ["aws-quick", "amazon-quick", "workmail", "flows", "agents", "amazon"]
+}

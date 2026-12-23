@@ -1,0 +1,24 @@
+{
+  "name": "aws-billing-cost-management",
+  "display_name": "AWS Billing and Cost Management MCP server (official, local)",
+  "provider": "aws",
+  "status": "stable",
+  "description": "Amazon's open-source server for AWS spend: Cost Explorer, budgets, anomalies, invoices, Savings Plans, and saving suggestions. Replaces the older Cost Explorer server.",
+  "config": {
+    "command": "uvx",
+    "args": ["awslabs.billing-cost-management-mcp-server@latest"],
+    "env": {
+      "AWS_PROFILE": "<your-billing-read-only-profile>",
+      "AWS_REGION": "us-east-1",
+      "FASTMCP_LOG_LEVEL": "ERROR"
+    }
+  },
+  "setup": [
+    "Install uv, sign in to AWS on your computer, and replace <your-billing-read-only-profile>.",
+    "Ask your AWS admin for read-only billing access, such as the AWSBillingReadOnlyAccess managed policy. In a company with many accounts, billing usually lives in one management account.",
+    "On Windows, use the .exe form shown on the homepage.",
+    "Each Cost Explorer API request costs $0.01, so ask for grouped totals instead of many small lookups."
+  ],
+  "scopes_note": "Use a billing read-only role. It can see spend across every account in the organization if your role can.",
+  "homepage": "https://github.com/awslabs/mcp/tree/main/src/billing-cost-management-mcp-server"
+}

@@ -56,3 +56,18 @@ Every skill in the bundle. Each works on pasted text or uploaded files; connecto
 | Skill | What it does | Best with |
 |---|---|---|
 | [`channel-catchup`](../plugins/chat-pro/skills/channel-catchup/SKILL.md) | What you missed in Slack, Teams, or Google Chat; drafts replies | Slack MCP, Microsoft 365, Google Chat |
+
+## cloud-pro
+| Skill | What it does | Best with |
+|---|---|---|
+| [`cloud-connect-helper`](../plugins/cloud-pro/skills/cloud-connect-helper/SKILL.md) | Picks the right AWS or Google Cloud connector, read-only by default, and drafts the access request | any |
+| [`cloud-cost-report`](../plugins/cloud-pro/skills/cloud-cost-report/SKILL.md) | Explains the AWS or Google Cloud bill: what changed, why, forecast, savings ideas | cost CSV, or the AWS billing or BigQuery connector |
+| [`cloud-query-helper`](../plugins/cloud-pro/skills/cloud-query-helper/SKILL.md) | BigQuery, Athena, and Redshift SQL and log searches, with a cost check before running | BigQuery or AWS connector |
+| [`cloud-incident-brief`](../plugins/cloud-pro/skills/cloud-incident-brief/SKILL.md) | Alert or logs → plain-language brief, timeline, and draft status updates | AWS or Google Cloud logging connector |
+
+## amazon-pro
+| Skill | What it does | Best with |
+|---|---|---|
+| [`quick-workspace-setup`](../plugins/amazon-pro/skills/quick-workspace-setup/SKILL.md) | Gets AWS Quick (formerly Amazon Quick) set up: connectors, approvals, skills, first task | AWS Quick |
+| [`quick-flow-builder`](../plugins/amazon-pro/skills/quick-flow-builder/SKILL.md) | Turns a repeated task into a Quick flow, agent, or skill, with approval stops and tests | AWS Quick |
+| [`workmail-migration-planner`](../plugins/amazon-pro/skills/workmail-migration-planner/SKILL.md) | Dated plan for leaving Amazon WorkMail before March 31, 2027 | any |

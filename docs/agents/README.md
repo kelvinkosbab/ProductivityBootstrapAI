@@ -1,6 +1,6 @@
 # Use these skills with any AI agent
 
-Every skill here is a plain [Agent Skills](https://agentskills.io/specification) folder: a `SKILL.md` with `name` and `description`, plus optional `references/`. As of late 2026 Anthropic, OpenAI, Google, and Microsoft all read this format, so the same skill works everywhere. Only the install step differs.
+Every skill here is a plain [Agent Skills](https://agentskills.io/specification) folder: a `SKILL.md` with `name` and `description`, plus optional `references/`. As of late 2026 Anthropic, OpenAI, Google, Microsoft, and Amazon all read this format, so the same skill works everywhere. Only the install step differs.
 
 Build the upload files once:
 
@@ -21,6 +21,8 @@ Or download them from the latest release: `https://github.com/kelvinkosbab/Produ
 | **Microsoft 365 Copilot** (Chat, Agent Builder, Cowork) | Upload `dist/zip-root/<skill>.zip` (SKILL.md at the zip root) | [microsoft.md](microsoft.md) |
 | **Copilot Studio** | Add skills to a modern agent | [microsoft.md](microsoft.md) |
 | **GitHub Copilot** (VS Code, Visual Studio, JetBrains, CLI, cloud agent) | `scripts/install_skills.sh --agent copilot` | [microsoft.md](microsoft.md) |
+| **AWS Quick** (formerly Amazon Quick) | Customize → Skills → Create → From folder → `dist/skills/<skill>` | [amazon.md](amazon.md) |
+| **Kiro** | `scripts/install_skills.sh --agent kiro` | [amazon.md](amazon.md) |
 | **Cursor, Windsurf, Cline, others** | Copy `dist/skills/` into the tool's skills or rules folder; or paste a `SKILL.md` | [other.md](other.md) |
 
 ## Install everything locally in one step

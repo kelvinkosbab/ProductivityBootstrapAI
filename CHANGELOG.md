@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add `cloud-pro` (`cloud-connect-helper`, `cloud-cost-report`, `cloud-query-helper`, `cloud-incident-brief`) for AWS and Google Cloud, and `amazon-pro` (`quick-workspace-setup`, `quick-flow-builder`, `workmail-migration-planner`) for AWS Quick, formerly Amazon Quick, and the WorkMail shutdown.
+- Add MCP recipes for the AWS MCP Server, AWS Billing and Cost Management, AWS Quick, Google Cloud, and the Google Cloud CLI; install guide for AWS Quick and Kiro; `--agent kiro` in the installer; a cloud and data starter pack.
+
 - `sheets-pro` adds `sheet-builder`, `pivot-and-dashboard`, `report-from-sheet`, `spreadsheet-automation` (Apps Script, Office Scripts with Power Automate, VBA, with tested snippets), and `sheet-data-connector` (IMPORTRANGE, Power Query, Connected Sheets, Jira Cloud for Sheets, add-ons). Starter packs updated.
 
 - One-prompt onboarding: `START-HERE.md` playbook any assistant can follow, `llms.txt`, a copy-paste prompt at the top of the README, starter packs by role, and a `getting-started` plugin with a `productivity-onboarding` skill.

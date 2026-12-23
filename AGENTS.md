@@ -8,7 +8,7 @@ Follow [START-HERE.md](START-HERE.md). It walks them through a short interview, 
 
 ## If you load skills natively
 
-Claude, ChatGPT, Codex, Gemini, Microsoft 365 Copilot, and GitHub Copilot all read Agent Skills. Install with the plugin marketplace (Claude) or `scripts/install_skills.sh --agent <claude|codex|gemini|copilot>`, or follow [docs/agents/](docs/agents/README.md) for your agent. Pick skills by their `description`.
+Claude, ChatGPT, Codex, Gemini, Microsoft 365 Copilot, GitHub Copilot, AWS Quick, and Kiro all read Agent Skills. Install with the plugin marketplace (Claude) or `scripts/install_skills.sh --agent <claude|codex|gemini|copilot|kiro>`, or follow [docs/agents/](docs/agents/README.md) for your agent. Pick skills by their `description`.
 
 ## If you don't
 

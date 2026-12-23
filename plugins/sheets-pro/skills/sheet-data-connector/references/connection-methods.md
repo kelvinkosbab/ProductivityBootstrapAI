@@ -11,6 +11,7 @@
 | Google Forms | Form → Responses → Link to Sheets | Live, no code |
 | Jira Cloud | **Jira Cloud for Sheets** add-on (Extensions → Add-ons): import by JQL or saved filter, or the `=JIRA("<JQL>")` function | A Workspace admin may need to allow add-ons |
 | BigQuery and Looker | **Connected Sheets** (Data → Data connectors) | Workspace editions that include it; pivots and charts over billions of rows |
+| Amazon Athena or Redshift | Export the query result as CSV, or a Marketplace add-on your admin allows | Use `cloud-query-helper` for the SQL; keep only the columns needed |
 | CRMs, trackers, ads, finance tools | The vendor's Sheets add-on, or a scheduled export to Drive | Check the Google Workspace Marketplace |
 | Any REST API | Apps Script with `UrlFetchApp` on a timer (`spreadsheet-automation`) | Store keys in Script Properties |
 | Many apps without code | Zapier, Make, n8n "add row" steps | Good for event-based syncs |
@@ -25,6 +26,7 @@
 | Web page table | Power Query: Data → From Web | Desktop Excel; refresh on open or every N minutes |
 | REST API returning JSON | Power Query: From Web, then expand JSON | Credentials stored in Excel's data source settings, not cells |
 | SQL Server, other databases | Get Data → From Database | Usually desktop Excel on Windows; follow company data policy |
+| BigQuery, Athena, Redshift | Get Data → From Database or From Other Sources, using the vendor's ODBC driver | Usually desktop Excel on Windows; import a summary, not raw rows |
 | Microsoft Forms | Forms → Open results in Excel | Live in Excel for the web |
 | Jira, Asana, CRMs | The vendor's Excel add-in or export; or Power Automate flows that add rows to an Excel Table | Check AppSource (Insert → Get Add-ins) |
 | Many apps without code | Power Automate, Zapier, Make "add a row to a table" | Excel file must be in OneDrive or SharePoint, data in a Table |

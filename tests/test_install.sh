@@ -37,6 +37,9 @@ run_installer --agent gemini --agent copilot --link --plugin chat-pro >/dev/null
 check "--plugin limits to one plugin" test "$(count "$HOME/.gemini/skills")" -eq 1
 check "--link creates symlinks" test -L "$HOME/.copilot/skills/channel-catchup"
 
+run_installer --agent kiro --plugin cloud-pro --plugin amazon-pro >/dev/null
+check "--agent kiro installs both plugins to ~/.kiro" test "$(count "$HOME/.kiro/skills")" -eq 7
+
 proj="$tmp/project"
 mkdir -p "$proj"
 run_installer --scope project --project "$proj" --agent copilot --agent codex >/dev/null
