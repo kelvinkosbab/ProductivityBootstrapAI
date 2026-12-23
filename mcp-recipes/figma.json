@@ -1,0 +1,19 @@
+{
+  "name": "figma",
+  "display_name": "Figma MCP server (official, hosted)",
+  "provider": "figma",
+  "status": "stable",
+  "description": "Official Figma server for Design, FigJam, Slides, and Make files: read frames, styles, and comments, and create or edit content. Editing is in beta.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.figma.com/mcp"
+  },
+  "setup": [
+    "Claude: Settings → Connectors → search Figma. Claude Code: claude plugin install figma@claude-plugins-official",
+    "Other assistants: add the URL and sign in. Only assistants in Figma's MCP catalog can connect.",
+    "On Organization and Enterprise plans, an admin may need to approve your assistant first.",
+    "Copy a link to one frame, not the whole file, and paste it into your request."
+  ],
+  "scopes_note": "Reading is limited by seat: View and Collab seats get 20 calls a month, and Dev and Full seats on paid plans get far more. Writing outside drafts needs a Full seat, is free during the beta, and is expected to become paid. Work in a copy, or a branch on Organization and Enterprise plans.",
+  "homepage": "https://developers.figma.com/docs/figma-mcp-server/"
+}

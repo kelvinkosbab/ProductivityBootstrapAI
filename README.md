@@ -14,7 +14,7 @@ Your assistant will ask about your job and your tools, pick a starter set of ski
 
 ## About
 
-A drop-in bundle of **AI skills, steering, and tool recipes** that help people get real work done with an AI assistant in the tools they already use every day: **email** (Gmail, Outlook, Apple Mail, Fastmail, Superhuman, Zoho Mail, Spark, Thunderbird, and shared inboxes like Front), **documents and slides** (Google Docs and Slides, Microsoft Word and PowerPoint, Confluence, Notion), **spreadsheets** (Google Sheets, Microsoft Excel), **work tracking and sprint planning** (Jira, Linear, Azure DevOps, Asana, Trello, monday.com, ClickUp), **team chat** (Slack, Teams, Google Chat), **meetings and calendars**, **AWS Quick** (formerly Amazon Quick), and the everyday side of **AWS and Google Cloud** (bills, data questions, alerts).
+A drop-in bundle of **AI skills, steering, and tool recipes** that help people get real work done with an AI assistant in the tools they already use every day: **email** (Gmail, Outlook, Apple Mail, Fastmail, Superhuman, Zoho Mail, Spark, Thunderbird, and shared inboxes like Front), **documents and slides** (Google Docs and Slides, Microsoft Word and PowerPoint, Keynote, Confluence, Notion), **design** (Figma, Canva, Adobe, Miro), **spreadsheets** (Google Sheets, Microsoft Excel), **work tracking and sprint planning** (Jira, Linear, Azure DevOps, Asana, Trello, monday.com, ClickUp), **team chat** (Slack, Teams, Google Chat), **meetings and calendars**, **AWS Quick** (formerly Amazon Quick), and the everyday side of **AWS and Google Cloud** (bills, data questions, alerts).
 
 It is the office-work sibling of [AppBootstrapAI](https://github.com/kelvinkosbab/AppBootstrapAI): instead of steering coding agents, it steers assistants like Claude, ChatGPT, Codex, Gemini, Microsoft 365 Copilot, and GitHub Copilot to triage an inbox, draft in your voice, turn notes into a memo, clean a messy spreadsheet, or prep for a meeting, safely and consistently.
 
@@ -25,7 +25,7 @@ It is the office-work sibling of [AppBootstrapAI](https://github.com/kelvinkosba
 | **Skills** (Agent Skills format) | On-demand procedures for email, documents, spreadsheets, and meetings. Each is a folder with a `SKILL.md`, following the open [Agent Skills spec](https://agentskills.io/specification), which Claude, ChatGPT, Codex, Gemini, Microsoft 365 Copilot, Copilot Studio, and GitHub Copilot all read. One source, every agent. |
 | **Claude plugins** | The skills are grouped into installable plugins through a plugin marketplace (`.claude-plugin/marketplace.json`). |
 | **Steering** | Templates for *who you are and how you work* (role, voice, priorities, guardrails), plus ready-to-paste versions for ChatGPT custom instructions, Gemini Gems, and Microsoft Copilot. |
-| **MCP recipes** | Vetted configs for connecting an assistant through the Model Context Protocol to Google Workspace, Microsoft 365 (Work IQ), Atlassian (Jira, Confluence, Trello), Linear, Asana, monday.com, ClickUp, Notion, Azure DevOps, Slack, AWS, AWS Quick, Google Cloud, and the email apps above. See [docs/supported-tools.md](docs/supported-tools.md). |
+| **MCP recipes** | Vetted configs for connecting an assistant through the Model Context Protocol to Google Workspace, Microsoft 365 (Work IQ), Atlassian (Jira, Confluence, Trello), Linear, Asana, monday.com, ClickUp, Notion, Azure DevOps, Slack, AWS, AWS Quick, Google Cloud, Figma, Canva, Adobe, Miro, Keynote, and the email apps above. See [docs/supported-tools.md](docs/supported-tools.md). |
 | **Guardrails** | Every skill that can act on your behalf (send, share, delete, schedule) drafts first and asks before it acts. |
 
 See [docs/catalog.md](docs/catalog.md) for every skill and [docs/roadmap.md](docs/roadmap.md) for what's coming next.
@@ -36,11 +36,12 @@ See [docs/catalog.md](docs/catalog.md) for every skill and [docs/roadmap.md](doc
 |---|---|
 | `getting-started` | `productivity-onboarding` |
 | `email-pro` | `inbox-triage`, `email-reply-drafter`, `email-thread-summarizer`, `follow-up-tracker`, `shared-inbox-manager` |
-| `docs-pro` | `doc-drafter`, `doc-editor`, `doc-summarizer`, `deck-builder` |
+| `docs-pro` | `doc-drafter`, `doc-editor`, `doc-summarizer`, `deck-builder`, `presentation-coach` |
 | `sheets-pro` | `spreadsheet-analyst`, `formula-helper`, `data-cleanup`, `sheet-builder`, `pivot-and-dashboard`, `report-from-sheet`, `spreadsheet-automation`, `sheet-data-connector` |
 | `meetings-pro` | `meeting-prep`, `meeting-notes-to-actions`, `weekly-status-report` |
 | `work-tracking-pro` | `ticket-writer`, `backlog-groomer`, `sprint-planner`, `standup-summarizer`, `sprint-review-and-retro`, `tracker-query-helper` |
 | `chat-pro` | `channel-catchup` |
+| `design-pro` | `design-brief-writer`, `brand-graphics-maker`, `design-reviewer`, `design-handoff`, `whiteboard-synthesizer` |
 | `cloud-pro` | `cloud-connect-helper`, `cloud-cost-report`, `cloud-query-helper`, `cloud-incident-brief` |
 | `amazon-pro` | `quick-workspace-setup`, `quick-flow-builder`, `workmail-migration-planner` |
 
@@ -74,6 +75,7 @@ Run `python3 scripts/build_exports.py` to build `dist/`. Step-by-step guides per
 /plugin install meetings-pro@productivity-bootstrap-ai
 /plugin install work-tracking-pro@productivity-bootstrap-ai
 /plugin install chat-pro@productivity-bootstrap-ai
+/plugin install design-pro@productivity-bootstrap-ai
 /plugin install cloud-pro@productivity-bootstrap-ai
 /plugin install amazon-pro@productivity-bootstrap-ai
 ```
@@ -100,7 +102,7 @@ Skills work on pasted text and uploaded files out of the box. To let the assista
 ```
 START-HERE.md                     # One-prompt onboarding playbook any AI assistant can follow
 llms.txt                          # Index for AI assistants that discover sites through llms.txt
-.claude-plugin/marketplace.json   # Plugin marketplace: lists the nine plugins
+.claude-plugin/marketplace.json   # Plugin marketplace: lists the ten plugins
 plugins/<plugin>/                 # One Claude plugin each
   .claude-plugin/plugin.json
   skills/<skill>/SKILL.md         # Agent Skills format, with references/ and assets/ when needed

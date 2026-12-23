@@ -56,6 +56,12 @@ Pick one pack by role, then swap a skill if their biggest time sink points elsew
 - **First win**: turn a page of notes into a one-pager
 - **Try tomorrow**: "Tighten this doc" · "Turn this doc into slides" · "Draft an announcement for…"
 
+## Designer, or anyone who works with one
+- **Skills**: `design-brief-writer`, `design-reviewer`, `design-handoff` (plugin: design-pro). Swap in `brand-graphics-maker` for someone who makes their own graphics in Canva, and `whiteboard-synthesizer` for workshop hosts.
+- **Connect**: Figma, Canva, Adobe, or Miro
+- **First win**: feedback on a screenshot of something they're working on
+- **Try tomorrow**: "Write a brief for a new landing page" · "What's missing from this Figma frame?" · "Summarize this Miro board"
+
 ## Student, freelancer, or small business
 - **Skills**: `inbox-triage`, `doc-drafter`, `sheet-builder`
 - **Connect**: email
@@ -66,4 +72,5 @@ Pick one pack by role, then swap a skill if their biggest time sink points elsew
 - `productivity-onboarding` (plugin: getting-started), so they can ask "what else can you help me with?" any time.
 - `quick-workspace-setup` and `quick-flow-builder` (plugin: amazon-pro) if they use AWS Quick, formerly Amazon Quick.
 - `workmail-migration-planner` (plugin: amazon-pro) if their company email runs on Amazon WorkMail, which ends March 31, 2027.
+- `presentation-coach` (plugin: docs-pro) if they have a talk or pitch coming up.
 - `channel-catchup` (plugin: chat-pro) if they live in Slack or Teams.

@@ -1,0 +1,18 @@
+{
+  "name": "pitch",
+  "display_name": "Pitch MCP server (official, hosted)",
+  "provider": "pitch",
+  "status": "stable",
+  "description": "Official Pitch server: search and read decks, create them from templates, edit slides, and manage share links and their visit counts.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.pitch.com/mcp"
+  },
+  "setup": [
+    "Claude or ChatGPT: find Pitch in the directory and connect. Sign in with email and the 6-digit code.",
+    "Other assistants: add the URL and sign in.",
+    "Choose one workspace per connection. New decks go to your private space unless you name a folder."
+  ],
+  "scopes_note": "It can create and change public share links, so approve each one. Some link and template features depend on your Pitch plan.",
+  "homepage": "https://help.pitch.com/en/articles/16849368-an-overview-of-pitch-s-mcp"
+}

@@ -19,6 +19,8 @@ Skills use the open Agent Skills format (a folder with a SKILL.md). Every skill 
 - [inbox-triage](plugins/email-pro/skills/inbox-triage/SKILL.md): sort an inbox and draft easy replies
 - [meeting-prep](plugins/meetings-pro/skills/meeting-prep/SKILL.md): one-page brief for upcoming meetings
 - [doc-drafter](plugins/docs-pro/skills/doc-drafter/SKILL.md): turn notes into a memo, proposal, or brief
+- [deck-builder](plugins/docs-pro/skills/deck-builder/SKILL.md): turn a doc or notes into slides
+- [design-reviewer](plugins/design-pro/skills/design-reviewer/SKILL.md): feedback on a design or mockup
 - [spreadsheet-analyst](plugins/sheets-pro/skills/spreadsheet-analyst/SKILL.md): answer questions about a spreadsheet
 - [ticket-writer](plugins/work-tracking-pro/skills/ticket-writer/SKILL.md): turn a bug report or idea into a good ticket
 - [cloud-cost-report](plugins/cloud-pro/skills/cloud-cost-report/SKILL.md): explain an AWS or Google Cloud bill

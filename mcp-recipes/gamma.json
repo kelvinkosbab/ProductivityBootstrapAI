@@ -1,0 +1,18 @@
+{
+  "name": "gamma",
+  "display_name": "Gamma MCP server (official, hosted)",
+  "provider": "gamma",
+  "status": "stable",
+  "description": "Official Gamma server: create and edit presentations, documents, and pages, and export to PPTX, PDF, or PNG. Works on every Gamma plan.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.gamma.app/mcp"
+  },
+  "setup": [
+    "Find Gamma in your assistant's connector directory and sign in.",
+    "If your assistant isn't listed, Gamma must approve its redirect address first; the homepage links to the request form.",
+    "Exports take a moment. Ask for the PPTX link when it's ready."
+  ],
+  "scopes_note": "Creating and editing use Gamma credits; reading and exporting don't. It can change sharing settings, so keep that on ask every time.",
+  "homepage": "https://developers.gamma.app/mcp/gamma-mcp-server"
+}

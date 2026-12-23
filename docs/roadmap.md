@@ -6,7 +6,6 @@ Ranked by how much time each saves a typical knowledge worker, and how safely an
 - **email-pro / `newsletter-digest`**: one weekly digest of newsletters and FYI mail, then bulk-archive on approval.
 - **email-pro / `email-rules-builder`**: propose Gmail filters or Outlook rules from triage patterns.
 - **email-pro / `out-of-office-catchup`**: a structured "while you were out" report across mail, docs, and calendar.
-- **docs-pro / `doc-to-slides`**: turn a doc into a slide outline (Google Slides / PowerPoint).
 - **docs-pro / `template-filler`**: fill a company template (offer letter, SOW, report) from a sheet row or notes, mail-merge style.
 - **docs-pro / `doc-comment-resolver`**: work through open comments in a Google Doc or Word file and propose a reply or edit for each.
 - **meetings-pro / `scheduling-assistant`**: find times across calendars and draft the invite or reply with options.
@@ -24,5 +23,5 @@ Ranked by how much time each saves a typical knowledge worker, and how safely an
 ## Packaging and tooling
 - `install.sh` like AppBootstrapAI: write steering into Claude, ChatGPT export text, and a Cowork-ready folder in one step.
 - Evals per skill: sample inboxes, docs, and sheets with expected outputs, run with skill-creator-style benchmarks.
-- More MCP recipes: Smartsheet, Wrike, Shortcut, Zoom and Meet transcripts, Todoist, Airtable, Miro.
+- More MCP recipes: Smartsheet, Wrike, Shortcut, Zoom and Meet transcripts, Todoist, Airtable, Beautiful.ai, Mural.
 - Publish to the Anthropic plugin directory once the skills are stable.

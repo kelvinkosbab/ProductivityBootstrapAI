@@ -2,7 +2,7 @@
 
 ## Project overview
 
-**ProductivityBootstrapAI** is a bundle of Agent Skills, steering templates, and MCP recipes that help people use AI assistants with everyday work tools: email (Gmail, Outlook, Apple Mail, Fastmail, shared inboxes, others), documents and slides (Google Docs and Slides, Word and PowerPoint, Confluence, Notion), spreadsheets (Sheets, Excel), work trackers (Jira, Linear, Azure DevOps, Asana, Trello, monday.com, ClickUp), team chat (Slack, Teams, Google Chat), calendars and meetings, AWS Quick, and the everyday side of AWS and Google Cloud (bills, data questions, incidents, access). It is not an app or a library. Its outputs are Markdown skills, JSON manifests, and docs that people install into Claude or paste into other assistants.
+**ProductivityBootstrapAI** is a bundle of Agent Skills, steering templates, and MCP recipes that help people use AI assistants with everyday work tools: email (Gmail, Outlook, Apple Mail, Fastmail, shared inboxes, others), documents and slides (Google Docs and Slides, Word and PowerPoint, Keynote, Confluence, Notion), design tools (Figma, Canva, Adobe, Miro), spreadsheets (Sheets, Excel), work trackers (Jira, Linear, Azure DevOps, Asana, Trello, monday.com, ClickUp), team chat (Slack, Teams, Google Chat), calendars and meetings, AWS Quick, and the everyday side of AWS and Google Cloud (bills, data questions, incidents, access). It is not an app or a library. Its outputs are Markdown skills, JSON manifests, and docs that people install into Claude or paste into other assistants.
 
 ## Layout
 

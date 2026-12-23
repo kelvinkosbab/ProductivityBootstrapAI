@@ -23,7 +23,7 @@ Every file below is plain Markdown at
 Explain in one sentence what you'll do: "I'll set you up with a set of work skills, get one task done for you right now, and show you how to keep using them." Then ask:
 
 1. **What's your role?** (for example manager, sales, project or product manager, engineer, operations, executive assistant, student or freelancer)
-2. **Which tools do you use most?** Email: Gmail / Outlook / Apple Mail / other. Docs: Google Docs / Word / Notion / Confluence. Sheets: Google Sheets / Excel. Tracker: Jira / Linear / Asana / Trello / monday.com / ClickUp / Azure DevOps / none. Chat: Slack / Teams / Google Chat.
+2. **Which tools do you use most?** Email: Gmail / Outlook / Apple Mail / other. Docs: Google Docs / Word / Notion / Confluence. Slides and design: PowerPoint / Google Slides / Keynote / Figma / Canva. Sheets: Google Sheets / Excel. Tracker: Jira / Linear / Asana / Trello / monday.com / ClickUp / Azure DevOps / none. Chat: Slack / Teams / Google Chat.
 3. **What eats most of your time?** (for example email, meetings, writing docs, spreadsheets, status updates, sprint planning)
 
 You already know which assistant you are. Don't ask them.
