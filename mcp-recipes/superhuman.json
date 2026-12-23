@@ -1,0 +1,19 @@
+{
+  "name": "superhuman",
+  "display_name": "Superhuman Mail MCP server (official, hosted)",
+  "provider": "superhuman",
+  "status": "stable",
+  "description": "Official Superhuman Mail server for searching, drafting, scheduling, and shared threads across the Gmail and Outlook accounts in Superhuman.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.mail.superhuman.com/mcp"
+  },
+  "setup": [
+    "Requires a Superhuman Business or Enterprise plan. On Enterprise it is off until an admin asks Superhuman to enable it.",
+    "Turn on Superhuman AI, and install the Superhuman Mail Chrome extension, which handles sign-in.",
+    "Claude: Settings → Connectors → search Superhuman Mail. Claude Code: claude mcp add --transport http superhuman https://mcp.mail.superhuman.com/mcp",
+    "In your assistant, keep send_draft on ask every time, or turn it off."
+  ],
+  "scopes_note": "It can send mail, not only draft it. Keep sending on ask every time.",
+  "homepage": "https://help.superhuman.com/hc/en-us/articles/46005696690317-Superhuman-Mail-MCP-Server"
+}

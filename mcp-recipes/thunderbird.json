@@ -1,0 +1,22 @@
+{
+  "name": "thunderbird",
+  "display_name": "Thunderbird MCP (community, local)",
+  "provider": "community",
+  "status": "stable",
+  "description": "Open-source Thunderbird add-on for mail, calendar, and contacts in every account set up in Thunderbird. Windows, Mac, and Linux.",
+  "config": {
+    "command": "node",
+    "args": [
+      "/absolute/path/to/thunderbird-mcp/mcp-bridge.cjs"
+    ]
+  },
+  "setup": [
+    "Install Node.js, then: git clone https://github.com/TKasperczyk/thunderbird-mcp",
+    "In Thunderbird: Tools → Add-ons → Install from File, choose dist/thunderbird-mcp.xpi, and restart.",
+    "Put the full path to mcp-bridge.cjs in the config above. Keep Thunderbird open while you use it.",
+    "In the add-on's settings, choose which accounts and tools the assistant can use.",
+    "Prefer an installer without Node.js for Claude Desktop? https://github.com/commonpost/thunderbird-mcp is a newer alternative."
+  ],
+  "scopes_note": "New messages open in Thunderbird for you to review and send. Keep the Block skipReview setting on. This is community software with access to your mail; check your organization's policy first.",
+  "homepage": "https://github.com/TKasperczyk/thunderbird-mcp"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "zoho-mail",
+  "display_name": "Zoho Mail MCP server (official, hosted)",
+  "provider": "zoho",
+  "status": "stable",
+  "description": "Zoho's official MCP service for Zoho Mail: search, read, draft, label, folders, and tasks. Free, and works with free and paid Zoho Mail plans.",
+  "config": {
+    "type": "http",
+    "url": "<your Zoho MCP server URL>"
+  },
+  "setup": [
+    "Sign in at https://mcp.zoho.com and choose Create MCP Server.",
+    "Add Tools → Zoho Mail, and pick only the tools you need: search, read, drafts, and labels. Leave out sending, deleting, forwarding, and the admin tools.",
+    "Open Connect and copy the MCP URL, then add it to your assistant as a custom connector and sign in.",
+    "Treat the URL like a password, because it contains a key. Don't share it or save it in a repository. If it leaks, choose Regenerate API Key."
+  ],
+  "scopes_note": "You choose the tools, so leave out Send, forwarding, and anything for administrators. For a team, keep Authorization on Demand so each person signs in as themselves.",
+  "homepage": "https://www.zoho.com/mail/help/mcp/getting-started.html"
+}

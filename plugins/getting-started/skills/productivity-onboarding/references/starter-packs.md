@@ -14,6 +14,12 @@ Pick one pack by role, then swap a skill if their biggest time sink points elsew
 - **First win**: find sent emails with no reply in the last two weeks and draft nudges
 - **Try tomorrow**: "Draft a follow-up to <client> about the proposal" · "Prep me for my call with <company>" · "Who hasn't gotten back to me?"
 
+## Customer support or a shared team inbox
+- **Skills**: `shared-inbox-manager`, `email-reply-drafter`, `ticket-writer` (plugins: email-pro, work-tracking-pro)
+- **Connect**: the shared inbox tool (Front, Missive, Help Scout, Spark) or email, plus the tracker
+- **First win**: list what's overdue in the shared inbox and draft the three most urgent replies
+- **Try tomorrow**: "What's overdue in support@?" · "Who should answer these?" · "Write the hand-off for the next shift"
+
 ## Project or product manager
 - **Skills**: `meeting-notes-to-actions`, `ticket-writer`, `sprint-planner` (plugins: meetings-pro, work-tracking-pro)
 - **Connect**: tracker (Jira, Linear, Asana, Azure DevOps…), calendar, docs

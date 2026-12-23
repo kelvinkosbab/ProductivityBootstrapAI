@@ -1,0 +1,18 @@
+{
+  "name": "front",
+  "display_name": "Front MCP server (official, hosted)",
+  "provider": "front",
+  "status": "stable",
+  "description": "Official Front server for shared inboxes: search and read conversations, draft replies, assign, tag, change status, and comment.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.frontapp.com/mcp"
+  },
+  "setup": [
+    "Claude or ChatGPT: add Front from the connector directory and sign in.",
+    "Other assistants: a Front admin creates an app with the Front MCP feature under Settings → Company → Developer, adds the assistant's redirect URL, and gives you the client ID and secret.",
+    "Choose the narrowest permissions that work: read, and write for drafts and assignments."
+  ],
+  "scopes_note": "Leave out the send scope. It acts as you, so it sees only the inboxes you can see.",
+  "homepage": "https://dev.frontapp.com/docs/mcp-server"
+}

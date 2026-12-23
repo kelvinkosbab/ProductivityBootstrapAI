@@ -13,7 +13,7 @@
     {
       "name": "email-pro",
       "source": "./plugins/email-pro",
-      "description": "Triage an inbox, draft replies in your voice, summarize long threads, and track follow-ups in Gmail or Outlook."
+      "description": "Triage an inbox, draft replies in your voice, summarize long threads, track follow-ups, and run a shared team inbox, in Gmail, Outlook, Apple Mail, Superhuman, Zoho Mail, Spark, Front, and more."
     },
     {
       "name": "docs-pro",

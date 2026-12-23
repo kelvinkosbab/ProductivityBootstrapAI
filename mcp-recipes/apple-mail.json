@@ -1,0 +1,22 @@
+{
+  "name": "apple-mail",
+  "display_name": "Apple Mail MCP server (community, local)",
+  "provider": "community",
+  "status": "stable",
+  "description": "Open-source server that works with the Mail app on a Mac, including every account set up in it (iCloud, Gmail, Outlook, Yahoo, and others). We found no official Apple server. Mac only.",
+  "config": {
+    "command": "uvx",
+    "args": [
+      "mcp-apple-mail",
+      "--read-only"
+    ]
+  },
+  "setup": [
+    "Set up at least one account in Mail and install uv.",
+    "Claude Desktop: download the .mcpb file from the project's Releases page and install it as an extension. Claude Code: claude mcp add apple-mail -- uvx mcp-apple-mail --read-only",
+    "The first time, macOS asks whether the app may control Mail. Choose Allow.",
+    "If a desktop app can't find uvx, use its full path (run: command -v uvx)."
+  ],
+  "scopes_note": "--read-only blocks sending. Drafts, moving, marking, and moving to trash still work, so approve those one at a time. This is community software with access to all mail in the app; check your organization's policy first.",
+  "homepage": "https://github.com/patrickfreyer/apple-mail-mcp"
+}

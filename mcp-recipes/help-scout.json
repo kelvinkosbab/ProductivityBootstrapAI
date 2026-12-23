@@ -1,0 +1,19 @@
+{
+  "name": "help-scout",
+  "display_name": "Help Scout MCP server (official, hosted)",
+  "provider": "help-scout",
+  "status": "stable",
+  "description": "Official Help Scout server for finding conversations, customers, saved replies, and reports. Read-only for new connections.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.helpscout.net/mcp"
+  },
+  "setup": [
+    "Works on Standard, Plus, and Pro plans. Reports need Plus or Pro.",
+    "Claude: add the URL as a custom connector and sign in to Help Scout. On Claude Team or Enterprise, an Owner adds it first.",
+    "ChatGPT: turn on Developer mode, then add the URL as a connector.",
+    "Replies are drafted in your assistant; paste them into Help Scout yourself."
+  ],
+  "scopes_note": "Read-only for new connections. Some accounts from the beta can still make changes, so check which tools appear.",
+  "homepage": "https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports"
+}
