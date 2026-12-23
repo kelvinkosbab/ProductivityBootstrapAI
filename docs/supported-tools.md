@@ -8,6 +8,7 @@ Every skill works on pasted text and uploaded files. Connecting a tool lets the 
 |---|---|---|
 | Gmail, Google Calendar | Claude's Gmail / Calendar connectors; Google's official MCP servers (developer preview) | [`google-workspace-official`](../mcp-recipes/google-workspace-official.json), [`google-workspace-community`](../mcp-recipes/google-workspace-community.json) |
 | Outlook mail and calendar | Claude's Microsoft 365 connector (Team/Enterprise); Microsoft Work IQ MCP (tenant-managed); community Graph server | [`microsoft-work-iq`](../mcp-recipes/microsoft-work-iq.json), [`microsoft-365-softeria`](../mcp-recipes/microsoft-365-softeria.json) |
+| Amazon WorkMail | No connector; the service ends March 31, 2027 | see [`workmail-migration-planner`](../plugins/amazon-pro/skills/workmail-migration-planner/SKILL.md) |
 | Fastmail | Official Fastmail MCP | [`fastmail`](../mcp-recipes/fastmail.json) |
 | Apple Mail, iCloud, Yahoo, Proton Mail, Thunderbird | Use the account's provider connector, a local IMAP MCP server (Proton via Bridge), or paste/export | see [email-clients reference](../plugins/email-pro/skills/inbox-triage/references/email-clients.md) |
 
@@ -18,6 +19,7 @@ Every skill works on pasted text and uploaded files. Connecting a tool lets the 
 | Google Docs, Sheets, Slides, Drive | Claude's Google Drive connector; Google's official MCP servers | `google-workspace-*` |
 | Word, Excel, PowerPoint, OneDrive, SharePoint | Claude's Microsoft 365 connector; Work IQ MCP; local docx/xlsx/pptx skills for files | `microsoft-work-iq`, `microsoft-365-softeria` |
 | Confluence | Atlassian Rovo MCP | [`atlassian-rovo`](../mcp-recipes/atlassian-rovo.json) |
+| AWS Quick documents and spaces, including Quick Docs (preview) | Quick's MCP server (preview; AWS documents Kiro CLI only) | [`aws-quick`](../mcp-recipes/aws-quick.json) |
 | Notion | Notion's hosted MCP | [`notion`](../mcp-recipes/notion.json) |
 
 ## Work tracking and sprint planning
@@ -41,5 +43,18 @@ Every skill works on pasted text and uploaded files. Connecting a tool lets the 
 | Slack | Slack's official MCP server / Claude's Slack connector | [`slack`](../mcp-recipes/slack.json) |
 | Microsoft Teams | Claude's Microsoft 365 connector; Work IQ MCP | `microsoft-work-iq` |
 | Google Chat | Google's official Chat MCP server | `google-workspace-official` |
+
+## Cloud: AWS and Google Cloud
+
+| Tool | Best connection | Recipe |
+|---|---|---|
+| AWS (Athena, Redshift, CloudWatch, S3, and other services) | Amazon's hosted AWS MCP Server | [`aws-mcp-server`](../mcp-recipes/aws-mcp-server.json) |
+| AWS costs and budgets | Amazon's Billing and Cost Management MCP server | [`aws-billing-cost-management`](../mcp-recipes/aws-billing-cost-management.json) |
+| BigQuery, Cloud Logging, Monitoring, Storage, and cost reports | Google Cloud's hosted MCP servers, one per product | [`google-cloud`](../mcp-recipes/google-cloud.json) |
+| Everything else in Google Cloud | Google Cloud CLI MCP server (preview; can change resources) | [`google-cloud-cli`](../mcp-recipes/google-cloud-cli.json) |
+
+For building software in the cloud, use the vendors' own skills: [Agent Toolkit for AWS](https://github.com/aws/agent-toolkit-for-aws) and [Google's skills](https://github.com/google/skills). The skills here cover the work around it: bills, data questions, incidents, and access.
+
+Start with read-only access. [`cloud-connect-helper`](../plugins/cloud-pro/skills/cloud-connect-helper/SKILL.md) walks through it.
 
 Endpoints and availability change often. Each recipe links to the vendor's page; check it before rolling out to a team.

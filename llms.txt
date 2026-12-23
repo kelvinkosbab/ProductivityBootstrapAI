@@ -21,10 +21,12 @@ Skills use the open Agent Skills format (a folder with a SKILL.md). Every skill 
 - [doc-drafter](plugins/docs-pro/skills/doc-drafter/SKILL.md): turn notes into a memo, proposal, or brief
 - [spreadsheet-analyst](plugins/sheets-pro/skills/spreadsheet-analyst/SKILL.md): answer questions about a spreadsheet
 - [ticket-writer](plugins/work-tracking-pro/skills/ticket-writer/SKILL.md): turn a bug report or idea into a good ticket
+- [cloud-cost-report](plugins/cloud-pro/skills/cloud-cost-report/SKILL.md): explain an AWS or Google Cloud bill
+- [quick-workspace-setup](plugins/amazon-pro/skills/quick-workspace-setup/SKILL.md): get started with AWS Quick (formerly Amazon Quick)
 
 ## Setup
 
-- [Install guides per assistant](docs/agents/README.md): Claude, ChatGPT and Codex, Gemini, Microsoft 365 Copilot and GitHub Copilot
+- [Install guides per assistant](docs/agents/README.md): Claude, ChatGPT and Codex, Gemini, Microsoft 365 Copilot and GitHub Copilot, AWS Quick and Kiro
 - [Connect your tools](docs/supported-tools.md): the best connector for each email, docs, tracker, and chat tool
 - [Personal profile template](steering/profile.template.md) and [voice template](steering/voice.template.md)
 

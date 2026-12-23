@@ -18,6 +18,8 @@ Ranked by how much time each saves a typical knowledge worker, and how safely an
 - **cross-cutting / `daily-brief`**: morning brief combining inbox-triage, meeting-prep, and follow-up-tracker.
 
 - **sheets-pro / `spreadsheet-models`**: forecasts, scenarios, and what-if tables (Goal Seek, data tables) with assumptions on their own tab.
+- **amazon-pro**: Quick Sheets and Quick Slides guidance once their previews open (planned for January 2027), and wider use of Quick's MCP server when AWS documents clients beyond Kiro.
+- **cloud-pro / `cloud-cleanup-list`**: idle resources with owners and estimated savings, as a review list.
 
 ## Packaging and tooling
 - `install.sh` like AppBootstrapAI: write steering into Claude, ChatGPT export text, and a Cowork-ready folder in one step.

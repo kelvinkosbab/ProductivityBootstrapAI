@@ -1,0 +1,20 @@
+{
+  "name": "aws-quick",
+  "display_name": "AWS Quick MCP server (official, hosted)",
+  "provider": "aws",
+  "status": "preview",
+  "description": "Lets Kiro CLI read and update your AWS Quick (formerly Amazon Quick) documents and spaces. AWS documents only Kiro CLI for now. To connect other tools into Quick, use Quick's own Connectors page instead.",
+  "config": {
+    "type": "http",
+    "url": "<your AWS Quick MCP server URL>"
+  },
+  "setup": [
+    "Get the server URL for your account from your Quick administrator.",
+    "Kiro CLI: kiro-cli mcp add --name AWS-Quick --url \"<your AWS Quick MCP server URL>\" --scope global",
+    "Start kiro-cli chat, run /mcp, and open the sign-in link in your browser.",
+    "Test with: List the documents in my Quick spaces.",
+    "The other direction (Quick using another tool): in Quick, Customize → Connectors → Create → Cloud connector → Model Context Protocol (MCP), then paste the hosted URL from another recipe. Requires Quick Enterprise."
+  ],
+  "scopes_note": "Uses your Quick permissions, including edits to documents you can edit. Review changes before accepting them.",
+  "homepage": "https://docs.aws.amazon.com/quick/latest/userguide/kiro-cli-connect.html"
+}

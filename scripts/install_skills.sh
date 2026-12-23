@@ -10,6 +10,7 @@
 #   codex    same as agents
 #   gemini   ~/.gemini/skills        / DIR/.gemini/skills
 #   copilot  ~/.copilot/skills       / DIR/.github/skills
+#   kiro     ~/.kiro/skills          / DIR/.kiro/skills
 #   all      claude + agents
 # Default: --agent all --scope user, every plugin. --link symlinks instead of copying,
 # so `git pull` updates installed skills. Works with macOS's bash 3.2.
@@ -41,8 +42,9 @@ dest_for() {
     claude) echo "$base/.claude/skills" ;;
     agents|codex) echo "$base/.agents/skills" ;;
     gemini) echo "$base/.gemini/skills" ;;
+    kiro) echo "$base/.kiro/skills" ;;
     copilot) if [ "$scope" = user ]; then echo "$base/.copilot/skills"; else echo "$base/.github/skills"; fi ;;
-    *) echo "Unknown agent: $1 (use claude, agents, codex, gemini, copilot, all)" >&2; exit 1 ;;
+    *) echo "Unknown agent: $1 (use claude, agents, codex, gemini, copilot, kiro, all)" >&2; exit 1 ;;
   esac
 }
 

@@ -7,7 +7,7 @@
 /plugin install email-pro@productivity-bootstrap-ai
 ```
 
-Repeat for `docs-pro`, `sheets-pro`, `meetings-pro`, `work-tracking-pro`, and `chat-pro`. Or copy skills directly: `scripts/install_skills.sh --agent claude`.
+Repeat for `docs-pro`, `sheets-pro`, `meetings-pro`, `work-tracking-pro`, `chat-pro`, `cloud-pro`, and `amazon-pro`. Or copy skills directly: `scripts/install_skills.sh --agent claude`.
 
 ## Claude.ai (web, desktop, mobile)
 

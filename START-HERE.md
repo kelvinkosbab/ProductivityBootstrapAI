@@ -60,7 +60,8 @@ Install their starter pack so the skills load automatically next time. Use the i
 | **ChatGPT** | Download links below; in ChatGPT open Skills and upload each one. If Skills isn't visible, their workspace admin needs to turn it on; meanwhile save the profile from Step 6 as custom instructions. |
 | **Gemini app** | Create a skill for each one and paste in the `SKILL.md` text (offer to give it to them ready to paste). Gemini Enterprise: Skills → Upload skill with the download links below. |
 | **Microsoft 365 Copilot** | Use the **-m365** download links below; in Copilot Chat open Agents & Skills and upload each. For a dedicated agent: New agent → Configure → Skills → Add (up to 8 skills per agent). |
-| **An agent that can run commands** (Claude Code, Codex, Gemini CLI, GitHub Copilot CLI) | Ask, then run: `git clone https://github.com/kelvinkosbab/ProductivityBootstrapAI ~/ProductivityBootstrapAI && ~/ProductivityBootstrapAI/scripts/install_skills.sh --link --plugin <plugin>` (repeat `--plugin` per plugin). Add `--agent codex`, `--agent gemini`, or `--agent copilot` to match. |
+| **AWS Quick** (formerly Amazon Quick) | Download links below, unzipped; then Customize → Skills → Create → From folder, once per skill. |
+| **An agent that can run commands** (Claude Code, Codex, Gemini CLI, GitHub Copilot CLI) | Ask, then run: `git clone https://github.com/kelvinkosbab/ProductivityBootstrapAI ~/ProductivityBootstrapAI && ~/ProductivityBootstrapAI/scripts/install_skills.sh --link --plugin <plugin>` (repeat `--plugin` per plugin). Add `--agent codex`, `--agent gemini`, `--agent copilot`, or `--agent kiro` to match. |
 | **Anything else** | Offer to save the 3 skills' text into the assistant's custom instructions or a project. |
 
 **Download links** (one file per skill; replace `<skill>` with the skill name):

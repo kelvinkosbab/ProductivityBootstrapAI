@@ -10,6 +10,7 @@ Most assistants now ship first-party connectors. Check these before installing a
 - **ChatGPT**: Settings → Connectors (Gmail, Google Drive, Outlook, SharePoint, and more, by plan).
 - **Gemini**: Google Workspace extensions are built in for Workspace accounts.
 - **Microsoft 365 Copilot**: already connected to your tenant's Outlook, Word, Excel, and Teams.
+- **AWS Quick** (formerly Amazon Quick): Customize → Connectors (Gmail, Outlook, Google Drive, OneDrive, Slack, Teams, Jira, and more).
 
 ## When you need more: MCP servers
 
@@ -22,5 +23,6 @@ Each tool's best connection and recipe are listed in [supported-tools.md](suppor
 ## Safety
 
 - Start read-only. Add write access when you use a skill that drafts or creates.
+- Cloud accounts (AWS, Google Cloud): use a separate read-only role or profile. The cloud's own permissions are the real limit, not a setting in the assistant.
 - Work accounts: check your organization's policy before connecting third-party apps.
 - Never commit OAuth client secrets or tokens. `.gitignore` excludes the common file names.

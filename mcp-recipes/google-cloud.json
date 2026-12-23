@@ -1,0 +1,25 @@
+{
+  "name": "google-cloud",
+  "display_name": "Google Cloud MCP servers (official, hosted)",
+  "provider": "google",
+  "status": "stable",
+  "description": "Google's hosted servers, one per Google Cloud product. This recipe covers the ones useful for data, logs, alerts, files, and costs; Google lists dozens more. App Optimize is in preview.",
+  "config": {
+    "bigquery": { "url": "https://bigquery.googleapis.com/mcp" },
+    "logging": { "url": "https://logging.googleapis.com/mcp" },
+    "monitoring": { "url": "https://monitoring.googleapis.com/mcp" },
+    "error-reporting": { "url": "https://clouderrorreporting.googleapis.com/mcp" },
+    "storage": { "url": "https://storage.googleapis.com/storage/mcp" },
+    "app-optimize": { "url": "https://appoptimize.googleapis.com/mcp" },
+    "developer-knowledge": { "url": "https://developerknowledge.googleapis.com/mcp" }
+  },
+  "setup": [
+    "In your Google Cloud project, enable the API for each product you need. Add only the servers you'll use.",
+    "Ask for the MCP Tool User role (roles/mcp.toolUser) plus the product's viewer role. For BigQuery: roles/bigquery.jobUser and roles/bigquery.dataViewer.",
+    "Create an OAuth 2.0 client of type Web application. For Claude, add the redirect URI https://claude.ai/api/mcp/auth_callback; for ChatGPT, https://chatgpt.com/connector_platform_oauth_redirect.",
+    "In Claude: Settings → Connectors → Add custom connector, one server URL each, with the client ID and secret under Advanced settings.",
+    "For building on Google Cloud, add Google's own skills: npx skills add google/skills, then choose the ones you need."
+  ],
+  "scopes_note": "Use viewer roles, limited to one project or dataset. In BigQuery, prefer execute_sql_readonly. Admins can block every tool that can write with an IAM deny policy: https://docs.cloud.google.com/mcp/prevent-read-write-tool-use",
+  "homepage": "https://docs.cloud.google.com/mcp/supported-products"
+}

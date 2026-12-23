@@ -1,0 +1,9 @@
+{
+  "name": "cloud-pro",
+  "version": "0.1.0",
+  "description": "Connect an assistant to AWS or Google Cloud safely, explain the cloud bill, write and price-check data and log queries, and turn alerts into a plain-language incident brief.",
+  "author": { "name": "ProductivityBootstrapAI contributors" },
+  "homepage": "https://github.com/kelvinkosbab/ProductivityBootstrapAI",
+  "license": "MIT",
+  "keywords": ["aws", "google-cloud", "gcp", "bigquery", "athena", "cloud-costs", "finops", "incidents"]
+}

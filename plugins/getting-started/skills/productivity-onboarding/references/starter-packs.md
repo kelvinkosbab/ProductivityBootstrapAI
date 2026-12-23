@@ -38,6 +38,12 @@ Pick one pack by role, then swap a skill if their biggest time sink points elsew
 - **First win**: one-page brief for tomorrow's meetings
 - **Try tomorrow**: "Brief me on my day" · "Summarize this thread" · "What needs my reply today?"
 
+## Cloud, IT, or data team (AWS or Google Cloud)
+- **Skills**: `cloud-cost-report`, `cloud-query-helper`, `cloud-incident-brief` (plugin: cloud-pro). Add `cloud-connect-helper` first if they want a live connection.
+- **Connect**: nothing at first; a cost CSV is enough. Later, read-only AWS or Google Cloud access
+- **First win**: explain last month's cloud bill from a CSV export
+- **Try tomorrow**: "Why did our AWS bill go up?" · "Write a BigQuery query for orders per day" · "What does this alert mean?"
+
 ## Writer, marketer, or communications
 - **Skills**: `doc-drafter`, `doc-editor`, `deck-builder` (plugin: docs-pro)
 - **Connect**: Google Drive, OneDrive, Notion, or Confluence
@@ -52,4 +58,6 @@ Pick one pack by role, then swap a skill if their biggest time sink points elsew
 
 ## Everyone, whatever the role
 - `productivity-onboarding` (plugin: getting-started), so they can ask "what else can you help me with?" any time.
+- `quick-workspace-setup` and `quick-flow-builder` (plugin: amazon-pro) if they use AWS Quick, formerly Amazon Quick.
+- `workmail-migration-planner` (plugin: amazon-pro) if their company email runs on Amazon WorkMail, which ends March 31, 2027.
 - `channel-catchup` (plugin: chat-pro) if they live in Slack or Teams.

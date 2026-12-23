@@ -1,0 +1,19 @@
+{
+  "name": "google-cloud-cli",
+  "display_name": "Google Cloud CLI MCP server (official, hosted)",
+  "provider": "google",
+  "status": "preview",
+  "description": "Runs gcloud and bq commands for you, so it reaches nearly every Google Cloud product. Powerful: it can create, change, and delete resources. Most people should use the per-product google-cloud recipe instead.",
+  "config": {
+    "type": "http",
+    "url": "https://cloudcli.googleapis.com/mcp"
+  },
+  "setup": [
+    "Use this only when no per-product server covers the job, and try it in a test project first.",
+    "Ask for the MCP Tool User role (roles/mcp.toolUser) and viewer roles on the project.",
+    "Sign in with an OAuth 2.0 client, set up the same way as the google-cloud recipe.",
+    "Review each command before approving it. Some commands, such as gcloud auth and gcloud config, aren't supported."
+  ],
+  "scopes_note": "There is no read-only switch on the server, and it asks for the broad cloud-platform scope. What it can do is limited only by your IAM roles, so use an identity with viewer roles.",
+  "homepage": "https://docs.cloud.google.com/sdk/use-gcloud-mcp"
+}
