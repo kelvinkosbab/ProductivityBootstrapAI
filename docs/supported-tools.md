@@ -10,7 +10,23 @@ Every skill works on pasted text and uploaded files. Connecting a tool lets the 
 | Outlook mail and calendar | Claude's Microsoft 365 connector (Team/Enterprise); Microsoft Work IQ MCP (tenant-managed); community Graph server | [`microsoft-work-iq`](../mcp-recipes/microsoft-work-iq.json), [`microsoft-365-softeria`](../mcp-recipes/microsoft-365-softeria.json) |
 | Amazon WorkMail | No connector; the service ends March 31, 2027 | see [`workmail-migration-planner`](../plugins/amazon-pro/skills/workmail-migration-planner/SKILL.md) |
 | Fastmail | Official Fastmail MCP | [`fastmail`](../mcp-recipes/fastmail.json) |
-| Apple Mail, iCloud, Yahoo, Proton Mail, Thunderbird | Use the account's provider connector, a local IMAP MCP server (Proton via Bridge), or paste/export | see [email-clients reference](../plugins/email-pro/skills/inbox-triage/references/email-clients.md) |
+| Superhuman | Official Superhuman Mail MCP (Business or Enterprise plan) | [`superhuman`](../mcp-recipes/superhuman.json) |
+| Zoho Mail | Official Zoho MCP | [`zoho-mail`](../mcp-recipes/zoho-mail.json) |
+| Spark | Spark Desktop's built-in MCP server | [`spark-mail`](../mcp-recipes/spark-mail.json) |
+| Apple Mail (Mac), including iCloud and Yahoo accounts set up in it | Community server on your Mac | [`apple-mail`](../mcp-recipes/apple-mail.json) |
+| Thunderbird, with any account set up in it | Community add-on | [`thunderbird`](../mcp-recipes/thunderbird.json) |
+| iCloud, Yahoo, Proton Mail | Use the account's provider connector, a local IMAP MCP server (Proton via Bridge), or paste/export | see [email-clients reference](../plugins/email-pro/skills/inbox-triage/references/email-clients.md) |
+
+## Shared team inboxes
+
+Use [`shared-inbox-manager`](../plugins/email-pro/skills/shared-inbox-manager/SKILL.md) with any of these, or a pasted list.
+
+| Tool | Best connection | Recipe |
+|---|---|---|
+| Front | Official Front MCP | [`front`](../mcp-recipes/front.json) |
+| Missive | Official Missive MCP (Productive or Business plan) | [`missive`](../mcp-recipes/missive.json) |
+| Help Scout | Official Help Scout MCP (read-only for new connections) | [`help-scout`](../mcp-recipes/help-scout.json) |
+| Spark shared inboxes | Spark Desktop's built-in MCP server | [`spark-mail`](../mcp-recipes/spark-mail.json) |
 
 ## Documents, slides, and wikis
 

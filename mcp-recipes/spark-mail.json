@@ -1,0 +1,21 @@
+{
+  "name": "spark-mail",
+  "display_name": "Spark Mail (official, local)",
+  "provider": "readdle",
+  "status": "stable",
+  "description": "The MCP server built into Spark Desktop's command-line tool, for mail, calendar, contacts, meeting notes, and shared inboxes in every account connected to Spark. Mac and Windows.",
+  "config": {
+    "command": "spark",
+    "args": [
+      "mcp"
+    ]
+  },
+  "setup": [
+    "In Spark Desktop, open Settings → AI Agents → Spark CLI Setup and follow the prompts. Spark must be running.",
+    "For each account, choose an access level: Off, Read, Triage, or Send.",
+    "Claude Desktop: install Spark.mcpb from https://github.com/readdle/spark-claude-extension. Other assistants: use the config above.",
+    "Optional: Spark's own skills, npx skills add https://github.com/readdle/spark-cli-skills"
+  ],
+  "scopes_note": "Choose Read, or Triage to let it save drafts and organize. Leave Send off. Triage and Send need Spark Pro; other plans are read-only.",
+  "homepage": "https://sparkmailapp.com/help/spark-cli/getting-started-with-spark-cli"
+}

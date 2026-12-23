@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add `shared-inbox-manager` to `email-pro`, with recipes for Front, Missive, and Help Scout and a customer support starter pack.
+- Add email recipes for Apple Mail, Superhuman, Zoho Mail, Spark, and Thunderbird.
+
 - Add `cloud-pro` (`cloud-connect-helper`, `cloud-cost-report`, `cloud-query-helper`, `cloud-incident-brief`) for AWS and Google Cloud, and `amazon-pro` (`quick-workspace-setup`, `quick-flow-builder`, `workmail-migration-planner`) for AWS Quick, formerly Amazon Quick, and the WorkMail shutdown.
 - Add MCP recipes for the AWS MCP Server, AWS Billing and Cost Management, AWS Quick, Google Cloud, and the Google Cloud CLI; install guide for AWS Quick and Kiro; `--agent kiro` in the installer; a cloud and data starter pack.
 

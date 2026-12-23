@@ -1,0 +1,19 @@
+{
+  "name": "missive",
+  "display_name": "Missive MCP server (official, hosted)",
+  "provider": "missive",
+  "status": "stable",
+  "description": "Official Missive server for team email: search conversations, look up contacts, check calendars, and draft replies.",
+  "config": {
+    "type": "http",
+    "url": "https://mcp.missiveapp.com"
+  },
+  "setup": [
+    "Requires a current Missive Productive or Business plan.",
+    "An admin turns on MCP access in every Missive organization you belong to.",
+    "Claude: Settings → Connectors → search Missive. ChatGPT: find Missive in the plugin directory. Other assistants: add the URL.",
+    "On the approval screen, check only the permissions you need."
+  ],
+  "scopes_note": "Leave sending unchecked on the approval screen. Missive's docs don't list tools to assign or close conversations, so do those in Missive.",
+  "homepage": "https://missiveapp.com/docs/ai/mcp/server"
+}

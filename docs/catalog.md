@@ -14,6 +14,7 @@ Every skill in the bundle. Each works on pasted text or uploaded files; connecto
 | [`email-reply-drafter`](../plugins/email-pro/skills/email-reply-drafter/SKILL.md) | Drafts replies and new emails in your voice | `steering/voice.md` |
 | [`email-thread-summarizer`](../plugins/email-pro/skills/email-thread-summarizer/SKILL.md) | TL;DR of long threads: decisions, open questions, who owes what | any |
 | [`follow-up-tracker`](../plugins/email-pro/skills/follow-up-tracker/SKILL.md) | Finds unanswered sent mail and unanswered asks; drafts nudges | mail connector |
+| [`shared-inbox-manager`](../plugins/email-pro/skills/shared-inbox-manager/SKILL.md) | Team inbox (support@, sales@): what's overdue, who owns what, drafts, hand-off summary | Front, Missive, Help Scout, or Spark connector |
 
 ## docs-pro
 | Skill | What it does | Best with |

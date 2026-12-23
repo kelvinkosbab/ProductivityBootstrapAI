@@ -14,7 +14,7 @@ Turn a pile of unread mail into a short, ranked list the user can act on in minu
 ## Inputs
 
 - **With a mail connector** (Gmail or Outlook MCP, see `mcp-recipes/`): search for the window the user named. Default to unread mail in the inbox from the last 24 hours, or since their last working day on a Monday. Fetch headers and snippets first and open full bodies only for messages that need it.
-- **Other mail apps** (Apple Mail, Fastmail, Proton Mail, Yahoo, Superhuman, Spark, Thunderbird): see `references/email-clients.md` for how each connects and its search syntax.
+- **Other mail apps** (Apple Mail, Fastmail, Proton Mail, Yahoo, Superhuman, Spark, Thunderbird, Zoho Mail): see `references/email-clients.md` for how each connects and its search syntax.
 - **Without one**: work on pasted emails, an exported `.eml`/`.mbox`, or a screenshot. Say which messages you could see.
 
 If the user has a `steering/profile.md`, read it for their VIPs, projects, and working hours.
@@ -62,5 +62,5 @@ Flag a thread as suspicious when it asks for money, gift cards, credentials, MFA
 ## Edge cases
 
 - **Huge inbox** (over 200 threads): triage the newest 100, say so, and offer to continue or to batch-archive by sender.
-- **Shared mailbox or delegate access**: say whose mailbox it is in the header and never send as someone else.
+- **Shared mailbox or delegate access**: say whose mailbox it is in the header and never send as someone else. For a team queue such as support@, use `shared-inbox-manager`.
 - **Calendar invites**: put them under Action needed with the time and conflicts; never accept or decline without approval.
