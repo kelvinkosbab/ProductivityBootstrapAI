@@ -11,7 +11,7 @@
 - `steering/` holds templates people fill in once (profile, voice) and exports for other assistants.
 - `mcp-recipes/*.json` holds one MCP server recipe each, with the same fields as AppBootstrapAI's recipes: `name`, `display_name`, `provider`, `description`, `config`, `setup`, `homepage`, plus `scopes_note` and `status`.
 - `docs/agents/` holds install guides per AI vendor. Skills must stay vendor-neutral: no Claude-only tool names or features in a `SKILL.md`; describe capabilities ("if a Gmail tool is available") instead.
-- `scripts/build_exports.py` builds `dist/` (zips for each upload flavor, plus `agents/openai.yaml`); `scripts/install_skills.sh` installs into each agent's skills folder. Never commit `dist/`.
+- `scripts/build_exports.py` builds `dist/` (zips for each upload flavor, plus `agents/openai.yaml`); `scripts/install_skills.sh` installs into each agent's skills folder, with a guided setup when run with no options in a terminal. Keep its wording free of jargon, and add any new plugin to its `menu`, `plugin_title`, `plugin_blurb`, and `plugin_try`. Never commit `dist/`.
 - `docs/supported-tools.md` maps each tool to its connector and recipe; update it with any new recipe.
 - `docs/catalog.md` must list every skill. Update it in the same change that adds or renames one, and run `python3 scripts/update_skill_index.py` to refresh the onboarding skill's index.
 - `START-HERE.md` is the onboarding playbook an assistant follows when a person pastes the one-line prompt from the README; `llms.txt` indexes the repo for agents. Keep both written for non-technical people: plain words, one step at a time, ask before acting. Its raw GitHub URLs only work while the repo is public.

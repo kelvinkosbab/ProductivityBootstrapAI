@@ -52,4 +52,74 @@ else
   pass=$((pass + 1)); echo "✓ unknown agent fails"
 fi
 
+# Friendly errors
+fails_with() { # text, installer options...
+  local text="$1" out; shift
+  if out="$(run_installer "$@" 2>&1)"; then return 1; fi
+  case "$out" in *"$text"*) return 0 ;; *) echo "$out"; return 1 ;; esac
+}
+check "a missing value is explained" fails_with "--agent needs a value" --agent
+check "an unknown plugin lists the choices" fails_with "Choose from: getting-started" --plugin nope
+check "a wrong scope is explained" fails_with "must be user or project" --scope nope
+
+# Guided setup, with made-up apps and typed answers. Only basic commands are on the PATH, so AI
+# tools installed on the machine running the tests don't change the result.
+export PBAI_APP_DIRS="$tmp/apps:$tmp/more apps"
+mkdir -p "$tmp/apps/Claude.app" "$tmp/apps/Cursor.app" "$tmp/more apps/Slack.app"
+sh_path="$(command -v "$sh_bin")"
+guided() { # answers, home, options...
+  local answers="$1" home="$2"; shift 2
+  mkdir -p "$home"
+  printf "$answers" | HOME="$home" PATH=/usr/bin:/bin "$sh_path" "$root/scripts/install_skills.sh" --guided "$@"
+}
+has() { case "$1" in *"$2"*) return 0 ;; *) echo "missing: $2"; return 1 ;; esac; }
+skills_in() { find "$root"/plugins/"$1"/skills -mindepth 1 -maxdepth 1 -type d | wc -l | tr -d ' '; }
+
+out="$(HOME="$tmp/g0" PATH=/usr/bin:/bin "$sh_path" "$root/scripts/install_skills.sh" --check)"
+check "--check finds AI apps" has "$out" "2. Cursor"
+check "--check finds work apps in a folder with a space" has "$out" "Slack: Team chat"
+check "--check writes nothing" test ! -e "$tmp/g0"
+
+out="$(guided '\n\n\n' "$tmp/g1")"
+check "guided setup suggests skills for installed apps" has "$out" "suggested because you have Slack"
+check "Return adds suggested skills to Claude" test -d "$tmp/g1/.claude/skills/channel-catchup"
+check "Return adds suggested skills to Cursor" test -d "$tmp/g1/.agents/skills/inbox-triage"
+check "skills that aren't suggested are left out" test ! -e "$tmp/g1/.claude/skills/ticket-writer"
+check "guided setup always adds the onboarding skill" test -d "$tmp/g1/.claude/skills/productivity-onboarding"
+
+out="$(guided '\n\n\n' "$tmp/g1")"
+check "running again shows what's already there" has "$out" "already added"
+check "running again has nothing to add" has "$out" "nothing to add"
+
+out="$(guided 'banana\n9\n1\n08, 1\nmaybe\nY\n' "$tmp/g2")"
+check "unclear answers are asked again" has "$out" "I didn't understand that"
+check "numbers pick the app and groups" test "$(count "$tmp/g2/.claude/skills")" -eq \
+  $(($(skills_in email-pro) + $(skills_in cloud-pro) + 1))
+check "apps that weren't picked are left alone" test ! -e "$tmp/g2/.agents"
+
+for answers in 'q\n' '\nquit\n' '\n\nn\n' '\n'; do
+  out="$(guided "$answers" "$tmp/g3")"
+  check "stopping early changes nothing ($answers)" test ! -e "$tmp/g3/.claude" -a ! -e "$tmp/g3/.agents"
+  check "stopping early says so ($answers)" has "$out" "Nothing was changed"
+done
+
+out="$(PBAI_APP_DIRS="$tmp/none" guided '' "$tmp/g4")"
+check "no AI app explains what to do instead" has "$out" "START-HERE.md"
+
+mkdir -p "$tmp/g5/.claude/skills/inbox-triage" "$tmp/elsewhere"
+echo mine >"$tmp/g5/.claude/skills/inbox-triage/SKILL.md"
+ln -s "$tmp/elsewhere" "$tmp/g5/.claude/skills/doc-editor"
+out="$(guided '1\n\n\n' "$tmp/g5")"
+check "a changed skill is kept" grep -q mine "$tmp/g5/.claude/skills/inbox-triage/SKILL.md"
+check "someone else's link is kept" test "$(readlink "$tmp/g5/.claude/skills/doc-editor")" = "$tmp/elsewhere"
+check "kept skills are listed" has "$out" "I left these as they were"
+
+guided '\n\n\n' "$tmp/g6" --dry-run >/dev/null
+check "a guided practice run writes nothing" test ! -e "$tmp/g6/.claude"
+
+for plugin in "$root"/plugins/*/; do
+  plugin="$(basename "$plugin")"
+  check "$plugin is in the installer" has "$(run_installer --dry-run --scope project --project "$tmp/p-$plugin" --plugin "$plugin")" "would install"
+done
+
 echo "✓ $pass install checks passed ($(uname -s), installer run with $("$sh_bin" --version | head -1))"

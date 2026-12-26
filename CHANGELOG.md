@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `scripts/install_skills.sh` with no options is now a guided setup in plain language: it finds the AI apps on the computer, suggests skills based on the work apps installed, shows what's already added, and says what to do next. `--check` only shows what it finds, `--agent cursor` is new, and mistakes in options are explained. It no longer replaces a link that points somewhere else.
+
 - Add `design-pro` (`design-brief-writer`, `brand-graphics-maker`, `design-reviewer`, `design-handoff`, `whiteboard-synthesizer`) and `presentation-coach` in `docs-pro`; `deck-builder` now covers each slide app and what breaks between them.
 - Add recipes for Figma, Canva, Adobe for creativity, Miro, Gamma, Pitch, Keynote, and Sketch, and a design starter pack.
 
