@@ -4,7 +4,7 @@ Many tools now read Agent Skills folders. Copy `dist/skills/<skill>/` (or symlin
 
 | Tool | Where skills go |
 |---|---|
-| Cursor | `.cursor/skills/` or `.agents/skills/` in a project (check your version's docs) |
+| Cursor | `scripts/install_skills.sh --agent cursor` → `~/.agents/skills`, or `.cursor/skills/` or `.agents/skills/` in a project |
 | Windsurf, Cline, Roo, Goose, OpenCode | `.agents/skills/` where supported; otherwise their rules folder |
 | Any agent that reads `AGENTS.md` | Point it at this repo's [AGENTS.md](../../AGENTS.md); it explains how to find and follow skills |
 

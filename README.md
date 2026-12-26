@@ -58,7 +58,8 @@ See [docs/catalog.md](docs/catalog.md) for every skill and [docs/roadmap.md](doc
 | GitHub Copilot | `scripts/install_skills.sh --agent copilot` |
 | AWS Quick (formerly Amazon Quick) | Customize → Skills → Create → From folder (`dist/skills/<skill>`) |
 | Kiro | `scripts/install_skills.sh --agent kiro` |
-| Cursor and others | Copy `dist/skills/` or paste a `SKILL.md` |
+| Cursor | `scripts/install_skills.sh --agent cursor` |
+| Others | Copy `dist/skills/` or paste a `SKILL.md` |
 
 Run `python3 scripts/build_exports.py` to build `dist/`. Step-by-step guides per vendor are in [docs/agents/](docs/agents/README.md).
 
@@ -80,7 +81,24 @@ Run `python3 scripts/build_exports.py` to build `dist/`. Step-by-step guides per
 /plugin install amazon-pro@productivity-bootstrap-ai
 ```
 
+### Guided setup on a Mac (no coding needed)
+
+This adds skills to the AI apps on your Mac: the Code tab in Claude, Codex in ChatGPT, GitHub Copilot in Visual Studio Code, Cursor, Gemini CLI, and Kiro.
+
+1. Open **Terminal**: press Command and Space together, type `Terminal`, and press Return.
+2. Copy this whole line, paste it into Terminal, and press Return:
+
+   ```bash
+   curl -fsSL https://github.com/kelvinkosbab/ProductivityBootstrapAI/archive/refs/heads/main.tar.gz | tar -xz -C "$TMPDIR" && "$TMPDIR/ProductivityBootstrapAI-main/scripts/install_skills.sh"
+   ```
+
+3. Answer three short questions. Pressing Return picks the suggested answer, and typing `q` stops.
+
+The setup looks at which AI apps and work apps (such as Outlook, Excel, Slack, Zoom, or Figma) you have, and suggests skills to match. That check happens on your Mac and isn't sent anywhere. If you use your AI assistant in a web browser, use the [one-step prompt](#get-started-in-one-step) instead.
+
 ### Every agent on your computer at once
+
+With no options, `scripts/install_skills.sh` runs the guided setup. `--check` shows what it finds without changing anything, and options skip the questions:
 
 ```bash
 git clone https://github.com/kelvinkosbab/ProductivityBootstrapAI
