@@ -177,11 +177,10 @@ plugin_app() {
   done
 }
 
-# How many skills from plugin $1 (or every plugin, with '*') are already in folder $2.
+# How many skills from plugin $1 are already in folder $2.
 count_present() {
   local s n=0
-  # shellcheck disable=SC2086 # $1 may be a glob
-  for s in "$root"/plugins/$1/skills/*/; do [ -e "$2/$(basename "$s")" ] && n=$((n + 1)); done
+  for s in "$root/plugins/$1"/skills/*/; do [ -e "$2/$(basename "$s")" ] && n=$((n + 1)); done
   echo "$n"
 }
 count_skills() {
@@ -194,9 +193,10 @@ found=()
 find_ai() { local a; for a in claude codex gemini copilot cursor kiro; do if has_ai "$a"; then found+=("$a"); fi; done; }
 
 show_ai() {
-  local a n i=0
+  local a p n i=0
   for a in "${found[@]}"; do
-    i=$((i + 1)); n="$(count_present '*' "$(ai_dest "$a")")"
+    i=$((i + 1)); n=0
+    for p in "${menu[@]}" getting-started; do n=$((n + $(count_present "$p" "$(ai_dest "$a")"))); done
     printf '  %s. %s' "$i" "$(ai_name "$a")"
     [ "$n" -gt 0 ] && printf '  %s(already has %s from here)%s' "$dim" "$(plural "$n" skill)" "$reset"
     echo

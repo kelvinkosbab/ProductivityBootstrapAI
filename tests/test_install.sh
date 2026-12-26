@@ -70,7 +70,7 @@ sh_path="$(command -v "$sh_bin")"
 guided() { # answers, home, options...
   local answers="$1" home="$2"; shift 2
   mkdir -p "$home"
-  printf "$answers" | HOME="$home" PATH=/usr/bin:/bin "$sh_path" "$root/scripts/install_skills.sh" --guided "$@"
+  printf '%b' "$answers" | HOME="$home" PATH=/usr/bin:/bin "$sh_path" "$root/scripts/install_skills.sh" --guided "$@"
 }
 has() { case "$1" in *"$2"*) return 0 ;; *) echo "missing: $2"; return 1 ;; esac; }
 skills_in() { find "$root"/plugins/"$1"/skills -mindepth 1 -maxdepth 1 -type d | wc -l | tr -d ' '; }
@@ -89,6 +89,7 @@ check "guided setup always adds the onboarding skill" test -d "$tmp/g1/.claude/s
 
 out="$(guided '\n\n\n' "$tmp/g1")"
 check "running again shows what's already there" has "$out" "already added"
+check "running again counts what each app has" has "$out" "1. Claude  (already has "
 check "running again has nothing to add" has "$out" "nothing to add"
 
 out="$(guided 'banana\n9\n1\n08, 1\nmaybe\nY\n' "$tmp/g2")"
